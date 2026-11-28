@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AutoSzereloFeketeAkos.Tests/AutoSzereloFeketeAkos.Tests.csproj" Id="fc83cba6-787f-4cbe-87b2-6b21b5c8877b" />
+  <Project Path="AutoszereloFeketeAkos/AutoszereloFeketeAkosApi.csproj" />
+  <Project Path="AutoszereloFeketeAkosApi.Contracts/AutoszereloFeketeAkosApi.Contracts.csproj" Id="75349809-5ad0-4cb2-8ea5-e1fc170b2318" />
+  <Project Path="AutoszereloFeketeAkosFrontend/AutoszereloFeketeAkosFrontend.csproj" Id="b43d70ba-3dd6-43d6-b5a2-9ad263251c11" />
+</Solution>

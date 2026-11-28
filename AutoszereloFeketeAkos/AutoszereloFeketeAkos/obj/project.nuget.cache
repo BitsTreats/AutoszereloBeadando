@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "VSzQXoTDW5c=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ákos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ákos\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
+    "C:\\Users\\Ákos\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
