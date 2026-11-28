@@ -1,9 +1,11 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace AutoszereloFeketeAkosApi.Models
 {
     public class Work
     {
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int Id { get; set; }
         public int ClientNum { get; set; }
         [RegularExpression("[A-Z]{3}-[0-9]{3}")]

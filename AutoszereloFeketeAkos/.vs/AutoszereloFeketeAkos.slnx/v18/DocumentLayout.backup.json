@@ -63,8 +63,7 @@
               "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\IWorkRepository.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:45:11.215Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T18:45:11.215Z"
             },
             {
               "$type": "Document",
@@ -76,8 +75,7 @@
               "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\IClientRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:44:58.256Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T18:44:58.256Z"
             },
             {
               "$type": "Document",
@@ -89,8 +87,7 @@
               "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\IClientService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:34:24.664Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T18:34:24.664Z"
             },
             {
               "$type": "Document",
@@ -102,8 +99,7 @@
               "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\IWorkSevice.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:34:11.667Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T18:34:11.667Z"
             },
             {
               "$type": "Document",
@@ -115,8 +111,7 @@
               "RelativeToolTip": "AutoszereloFeketeAkos\\Models\\Work.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAiwA8AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T15:54:11.629Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T15:54:11.629Z"
             },
             {
               "$type": "Document",
@@ -128,8 +123,7 @@
               "RelativeToolTip": "AutoszereloFeketeAkos\\Models\\Client.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T15:53:52.411Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-28T15:53:52.411Z"
             }
           ]
         }

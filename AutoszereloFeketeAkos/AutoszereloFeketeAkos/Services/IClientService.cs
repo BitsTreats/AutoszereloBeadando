@@ -8,7 +8,7 @@ namespace AutoszereloFeketeAkosApi.Services
 
         Task<Client> GetClientAsync(int clientNum);
 
-        Task AddClientAsync(Client newClient);
+        Task<Client> AddClientAsync(Client newClient);
 
         Task UpdateClientAsync(int clientNum, Client client);
 
