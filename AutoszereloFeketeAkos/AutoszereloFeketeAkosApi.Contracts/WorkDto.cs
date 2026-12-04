@@ -1,5 +1,4 @@
-﻿using AutoszereloFeketeAkosApi.Models;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace AutoszereloFeketeAkosApi.Contracts
@@ -8,9 +7,9 @@ namespace AutoszereloFeketeAkosApi.Contracts
     {
         public int Id { get; set; }
 
-        public Work.WORKCATEGORY WorkCategory;
+        public WorkEnums.WORKCATEGORY WorkCategory;
 
-        public Work.WORKSTATE WorkState;
+        public WorkEnums.WORKSTATE WorkState;
 
         public float WorkTimeInHours { get; set; }
     }

@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using AutoszereloFeketeAkosApi.Contracts;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace AutoszereloFeketeAkosApi.Models
@@ -12,40 +13,26 @@ namespace AutoszereloFeketeAkosApi.Models
         public string VehicleLicensePlate { get; set; }
         [Range(1900, int.MaxValue)]
         public int VehicleManufacturingYear { get; set; }
-        public enum WORKCATEGORY
-        {
-            KAROSSZÉRIA,
-            MOTOR,
-            FUTOMU,
-            FEKBERENDEZES
-        }
 
-        public WORKCATEGORY WorkCategory;
+        public WorkEnums.WORKCATEGORY WorkCategory;
 
         public string ShortDamageDesc;
 
         [Range(1, 10)]
         public int DamageSeverity;
-        
-        public enum WORKSTATE
-        {
-            PREPARING = 1,
-            INPROGRESS = 2,
-            DONE = 3
-        }
 
-        public WORKSTATE WorkState;
+        public WorkEnums.WORKSTATE WorkState;
 
         public string WorkLog;
 
-        public bool ChangeWorkState(WORKSTATE newState)
+        public bool ChangeWorkState(WorkEnums.WORKSTATE newState)
         {
             if (newState < WorkState)
             {
                 return false;
             }
 
-            if (newState == WORKSTATE.DONE && WorkLog.Length == 0)
+            if (newState == WorkEnums.WORKSTATE.DONE && WorkLog.Length == 0)
             {
                 return false;
             }
@@ -54,7 +41,7 @@ namespace AutoszereloFeketeAkosApi.Models
             return true;
         }
 
-        public static float WorkHourEstimation(int VehicleManufacturingYear, WORKCATEGORY WorkCategory, int DamageSeverity, List<Work> OngoingWorkList)
+        public static float WorkHourEstimation(int VehicleManufacturingYear, WorkEnums.WORKCATEGORY WorkCategory, int DamageSeverity, List<Work> OngoingWorkList)
         {
             int categoryVal;
             float vehicleAgeVal;
@@ -65,16 +52,16 @@ namespace AutoszereloFeketeAkosApi.Models
 
             switch (WorkCategory)
             {
-                case WORKCATEGORY.KAROSSZÉRIA:
+                case WorkEnums.WORKCATEGORY.KAROSSZÉRIA:
                     categoryVal = 3;
                     break;
-                case WORKCATEGORY.MOTOR:
+                case WorkEnums.WORKCATEGORY.MOTOR:
                     categoryVal = 8;
                     break;
-                case WORKCATEGORY.FUTOMU:
+                case WorkEnums.WORKCATEGORY.FUTOMU:
                     categoryVal = 6;
                     break;
-                case WORKCATEGORY.FEKBERENDEZES:
+                case WorkEnums.WORKCATEGORY.FEKBERENDEZES:
                     categoryVal = 4;
                     break;
                 default:
@@ -124,7 +111,7 @@ namespace AutoszereloFeketeAkosApi.Models
 
             foreach (var work in OngoingWorkList)
             {
-                if (work.WorkState != WORKSTATE.DONE)
+                if (work.WorkState != WorkEnums.WORKSTATE.DONE)
                 {
                     workCounter++;
                 }

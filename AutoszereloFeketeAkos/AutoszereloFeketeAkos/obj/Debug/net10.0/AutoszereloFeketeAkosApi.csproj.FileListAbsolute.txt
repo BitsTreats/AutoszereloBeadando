@@ -32,3 +32,14 @@ C:\Users\Ákos\source\repos\C-Beadando_Autoszerelo\AutoszereloFeketeAkos\Autosze
 C:\Users\Ákos\source\repos\C-Beadando_Autoszerelo\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.pdb
 C:\Users\Ákos\source\repos\C-Beadando_Autoszerelo\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.genruntimeconfig.cache
 C:\Users\Ákos\source\repos\C-Beadando_Autoszerelo\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\ref\AutoszereloFeketeAkosApi.dll
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.csproj.AssemblyReference.cache
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.AssemblyInfoInputs.cache
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.AssemblyInfo.cs
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.csproj.CoreCompileInputs.cache
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.sourcelink.json
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.dll
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\refint\AutoszereloFeketeAkosApi.dll
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkos\obj\Debug\net10.0\AutoszereloFeketeAkosApi.pdb

@@ -1,5 +1,4 @@
-﻿using AutoszereloFeketeAkosApi.Models;
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 
 namespace AutoszereloFeketeAkosApi.Contracts
 {
@@ -11,14 +10,14 @@ namespace AutoszereloFeketeAkosApi.Contracts
         [Range(1900, int.MaxValue)]
         public int VehicleManufacturingYear { get; set; }
 
-        public Work.WORKCATEGORY WorkCategory;
+        public WorkEnums.WORKCATEGORY WorkCategory;
 
         public string ShortDamageDesc;
 
         [Range(1, 10)]
         public int DamageSeverity;
 
-        public Work.WORKSTATE WorkState;
+        public WorkEnums.WORKSTATE WorkState;
 
         public string WorkLog;
     }
