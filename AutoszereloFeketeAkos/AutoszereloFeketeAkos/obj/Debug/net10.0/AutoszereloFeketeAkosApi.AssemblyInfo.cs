@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoszereloFeketeAkosApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2e4f85173bb96842c410b33fc5cebebac246c537")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f27a0a55cafdf2296f5182940f00ae2c221580a")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoszereloFeketeAkosApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoszereloFeketeAkosApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
