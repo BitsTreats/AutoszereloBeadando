@@ -1,0 +1,82 @@
+﻿@page "/jobs"
+@inject HttpClient Http
+@inject AutoszereloRegistrationApiClient Api
+
+<PageTitle>Jobs</PageTitle>
+
+<h1>Ongoing jobs</h1>
+
+<p>Here are all the ongoing jobs listed below.</p>
+
+@if(_jobs is not null)
+{
+    <p role="alert">@_error</p>
+}
+
+@if (_jobs is null && _error is null)
+{
+    <p>Loading jobs...</p>
+}
+else if (_jobs is { Count: 0 })
+{
+    <p>No registered jobs yet.</p>
+}
+else
+{
+    <table class="table-responsive">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th aria-label="Temperature in Celsius">Temp. (C)</th>
+                <th aria-label="Temperature in Fahrenheit">Temp. (F)</th>
+                <th>Summary</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var job in _jobs)
+            {
+                <tr>
+                    <td>@job.Id</td>
+                    <td>@job.JobCategory</td>
+                    <td>@job.JobState</td>
+                    <td>@JobHelper.JobHourEstimation(job.VehicleManufacturingYear, job.JobCategory, job.DamageSeverity, _jobs.Count)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private IReadOnlyList<JobDto>? _jobs;
+
+    private bool _isBusy;
+
+    private string? _error;
+
+    protected override Task OnInitializedAsync() => LoadJobsAsync();
+
+    private async Task LoadJobsAsync()
+    {
+        if (_isBusy)
+        {
+            return;
+        }
+
+        _isBusy = true;
+        _error = null;
+        _jobs = null;
+
+        try
+        {
+            _jobs = await Api.GetOngoingJobListAsync();
+        }
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
+        {
+            _error = $"Could not load ongoing jobs: ${exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+}

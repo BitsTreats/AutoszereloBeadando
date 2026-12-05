@@ -10,14 +10,14 @@ namespace AutoszereloFeketeAkosApi.Contracts
         [Range(1900, int.MaxValue)]
         public int VehicleManufacturingYear { get; init; }
 
-        public JobEnums.JOBCATEGORY JobCategory { get; init; }
+        public JobHelper.JOBCATEGORY JobCategory { get; init; }
 
         public string ShortDamageDesc { get; init; }
 
         [Range(1, 10)]
         public int DamageSeverity { get; init; }
 
-        public JobEnums.JOBSTATE JobState { get; init; }
+        public JobHelper.JOBSTATE JobState { get; init; }
 
         public string JobLog { get; init; }
     }

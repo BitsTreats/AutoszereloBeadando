@@ -16,7 +16,7 @@ namespace AutoszereloFeketeAkosFrontend.Services
         public async Task<IReadOnlyList<JobDto>> GetOngoingJobListAsync()
         {
             var response = await httpClient.GetFromJsonAsync<GetJobsResponse>("Job");
-            return response?.Jobs ?? throw new InvalidDataException("The API found 0 ongoing work.");
+            return response?.Jobs ?? throw new InvalidDataException("The API found 0 ongoing jobs.");
         }
 
         public async Task<Guid> AddClientAsync(AddClientRequest request)
@@ -34,7 +34,7 @@ namespace AutoszereloFeketeAkosFrontend.Services
             response.EnsureSuccessStatusCode();
 
             var result = await response.Content.ReadFromJsonAsync<AddJobResponse>();
-            return (result ?? throw new InvalidDataException("The API returned no work response.")).Id;
+            return (result ?? throw new InvalidDataException("The API returned no job response.")).Id;
         }
 
         public async Task DeleteClientAsync(Guid clientNum)
@@ -43,9 +43,9 @@ namespace AutoszereloFeketeAkosFrontend.Services
             response.EnsureSuccessStatusCode();
         }
 
-        public async Task DeleteJobAsync(Guid workId)
+        public async Task DeleteJobAsync(Guid jobId)
         {
-            using var response = await httpClient.DeleteAsync($"Job/{workId}");
+            using var response = await httpClient.DeleteAsync($"Job/{jobId}");
             response.EnsureSuccessStatusCode();
         }
 
@@ -55,9 +55,9 @@ namespace AutoszereloFeketeAkosFrontend.Services
             response.EnsureSuccessStatusCode();
         }
 
-        public async Task UpdateJobAsync(Guid workId, UpdateJobRequest request)
+        public async Task UpdateJobAsync(Guid jobId, UpdateJobRequest request)
         {
-            using var response = await httpClient.PutAsJsonAsync($"Job/{workId}", request);
+            using var response = await httpClient.PutAsJsonAsync($"Job/{jobId}", request);
             response.EnsureSuccessStatusCode();
         }
     }

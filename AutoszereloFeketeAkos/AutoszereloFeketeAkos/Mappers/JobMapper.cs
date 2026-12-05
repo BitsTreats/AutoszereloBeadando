@@ -36,8 +36,7 @@ namespace AutoszereloFeketeAkosApi.Mappers
             {
                 Id = entity.Id,
                 JobCategory = entity.JobCategory,
-                JobState = entity.JobState,
-                JobTimeInHours = 0
+                JobState = entity.JobState
             };
 
         public static List<JobDto> ToDto(this List<Job> entity) =>

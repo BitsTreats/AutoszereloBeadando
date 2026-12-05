@@ -16,7 +16,7 @@ namespace AutoszereloFeketeAkosApi.Contracts
         public int VehicleManufacturingYear { get; init; }
 
         [Required]
-        public JobEnums.JOBCATEGORY JobCategory { get; init; }
+        public JobHelper.JOBCATEGORY JobCategory { get; init; }
 
         public string ShortDamageDesc { get; init; }
 
@@ -25,7 +25,7 @@ namespace AutoszereloFeketeAkosApi.Contracts
         public int DamageSeverity { get; init; }
 
         [Required]
-        public JobEnums.JOBSTATE JobState { get; init; }
+        public JobHelper.JOBSTATE JobState { get; init; }
 
         public string JobLog { get; init; }
     }

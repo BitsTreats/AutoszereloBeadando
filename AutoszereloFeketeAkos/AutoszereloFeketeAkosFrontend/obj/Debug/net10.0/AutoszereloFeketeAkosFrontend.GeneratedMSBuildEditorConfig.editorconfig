@@ -33,6 +33,14 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = QXBwLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
+[C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/Pages/AddClient.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRkQ2xpZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/Pages/AddJob.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRkSm9iLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/Pages/Clients.razor]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50cy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
@@ -41,12 +49,12 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/Pages/NotFound.razor]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQucmF6b3I=
+[C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/Pages/Jobs.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSm9icy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/Pages/Weather.razor]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXNcV2VhdGhlci5yYXpvcg==
+[C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/Pages/NotFound.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/Ákos/source/repos/AutoszereloBeadando/AutoszereloBeadando/AutoszereloFeketeAkos/AutoszereloFeketeAkosFrontend/_Imports.razor]

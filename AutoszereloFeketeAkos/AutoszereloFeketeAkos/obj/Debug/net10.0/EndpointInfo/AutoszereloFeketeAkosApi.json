@@ -546,15 +546,40 @@
             "type": "string",
             "format": "uuid"
           },
+          "clientNum": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "vehicleLicensePlate": {
+            "pattern": "[A-Z]{3}-[0-9]{3}",
+            "type": "string",
+            "nullable": true
+          },
+          "vehicleManufacturingYear": {
+            "maximum": 2147483647,
+            "minimum": 1900,
+            "type": "integer",
+            "format": "int32"
+          },
           "jobCategory": {
             "$ref": "#/components/schemas/JOBCATEGORY"
+          },
+          "shortDamageDesc": {
+            "type": "string",
+            "nullable": true
+          },
+          "damageSeverity": {
+            "maximum": 10,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32"
           },
           "jobState": {
             "$ref": "#/components/schemas/JOBSTATE"
           },
-          "jobTimeInHours": {
-            "type": "number",
-            "format": "float"
+          "jobLog": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
