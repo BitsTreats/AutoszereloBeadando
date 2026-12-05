@@ -3,164 +3,112 @@
   "WorkspaceRootPath": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\workenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\workenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\workdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\workdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\updateworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\updateworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\updateclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\updateclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\getworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\getworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\getmultpileworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\getmultpileworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\getclientsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\getclientsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\getclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\getclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\addworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\addworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\addworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\addworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\addclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\addclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\addclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\addclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\models\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\models\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\controllers\\workcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\controllers\\workcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\addclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\addclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\services\\workservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\services\\workservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\services\\iworksevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\services\\iworksevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\mappers\\clientmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\mappers\\clientmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\repositories\\iworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\repositories\\iworkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\repositories\\workrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\repositories\\workrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\mappers\\workmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\mappers\\workmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\workdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\workdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\updateworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\updateworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\addjobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\addjobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\updateclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\updateclientrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B43D70BA-3DD6-43D6-B5A2-9AD263251C11}|AutoszereloFeketeAkosFrontend\\AutoszereloFeketeAkosFrontend.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosfrontend\\services\\autoszereloregistrationapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B43D70BA-3DD6-43D6-B5A2-9AD263251C11}|AutoszereloFeketeAkosFrontend\\AutoszereloFeketeAkosFrontend.csproj|solutionrelative:autoszerelofeketeakosfrontend\\services\\autoszereloregistrationapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\getmultpileworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\getmultpileworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\controllers\\jobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\controllers\\jobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\getworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\getworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\services\\jobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\services\\jobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\getclientsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\getclientsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\services\\ijobsevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\services\\ijobsevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\getclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\getclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\addclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\addclientresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\addworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\addworkrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\addworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\addworkresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\services\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\repositories\\jobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\repositories\\jobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\repositories\\ijobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\repositories\\ijobrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\mappers\\jobmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\mappers\\jobmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\updatejobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\updatejobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\jobenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\jobenums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\getjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\getjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\addjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\addjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\updatejobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\updatejobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\getjobsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\getjobsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\getjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\getjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\addjobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\addjobrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\addjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\addjobresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\models\\job.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakos\\contracts\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7EEC7DF-1281-8C6B-6E4C-A67A367E683F}|AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj|solutionrelative:autoszerelofeketeakos\\contracts\\jobdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|c:\\users\\\u00E1kos\\source\\repos\\autoszerelobeadando\\autoszerelobeadando\\autoszerelofeketeakos\\autoszerelofeketeakosapi.contracts\\getjobsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75349809-5AD0-4CB2-8EA5-E1FC170B2318}|AutoszereloFeketeAkosApi.Contracts\\AutoszereloFeketeAkosApi.Contracts.csproj|solutionrelative:autoszerelofeketeakosapi.contracts\\getjobsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -170,502 +118,358 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UpdateClientRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\UpdateClientRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\UpdateClientRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\UpdateClientRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\UpdateClientRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:29:09.938Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "GetWorkResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetWorkResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\GetWorkResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetWorkResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\GetWorkResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:29:08.114Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GetMultpileWorkResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetMultpileWorkResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\GetMultpileWorkResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetMultpileWorkResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\GetMultpileWorkResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:29:06.791Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "GetClientsResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetClientsResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\GetClientsResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetClientsResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\GetClientsResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:29:05.114Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "GetClientResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetClientResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\GetClientResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetClientResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\GetClientResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:29:03.866Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "WorkEnums.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\WorkEnums.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\WorkEnums.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\WorkEnums.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\WorkEnums.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAYwA4AAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:22:54.882Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "WorkDto.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\WorkDto.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\WorkDto.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\WorkDto.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\WorkDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:11:47.791Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "AddClientRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddClientRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\AddClientRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddClientRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\AddClientRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:08:50.121Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "AddClientResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddClientResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\AddClientResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddClientResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\AddClientResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:06:40.733Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ClientDto.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\ClientDto.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\ClientDto.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\ClientDto.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\ClientDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:08:46.416Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AddWorkResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddWorkResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\AddWorkResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddWorkResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\AddWorkResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:08:44.294Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UpdateWorkRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\UpdateWorkRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\UpdateWorkRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\UpdateWorkRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\UpdateWorkRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:05:39.279Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "AddWorkRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddWorkRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\AddWorkRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddWorkRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\AddWorkRequest.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T18:05:04.329Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "WorkController.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Controllers\\WorkController.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Controllers\\WorkController.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Controllers\\WorkController.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Controllers\\WorkController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwA4AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T14:51:08.331Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "WorkMapper.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Mappers\\WorkMapper.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Mappers\\WorkMapper.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Mappers\\WorkMapper.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Mappers\\WorkMapper.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwCoAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:47:06.981Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Work.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Models\\Work.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Models\\Work.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Models\\Work.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Models\\Work.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAAD8AAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T15:54:11.629Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "ClientMapper.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Mappers\\ClientMapper.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Mappers\\ClientMapper.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Mappers\\ClientMapper.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Mappers\\ClientMapper.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAzwA4AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:38:38.773Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
               "Title": "ClientController.cs",
               "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Controllers\\ClientController.cs",
               "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Controllers\\ClientController.cs",
               "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Controllers\\ClientController.cs",
               "RelativeToolTip": "AutoszereloFeketeAkos\\Controllers\\ClientController.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAowAgAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:30:13.149Z"
+              "WhenOpened": "2026-12-05T10:39:01.017Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "UpdateWorkRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\UpdateWorkRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\UpdateWorkRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\UpdateWorkRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\UpdateWorkRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:23:25.374Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "UpdateClientRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\UpdateClientRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\UpdateClientRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\UpdateClientRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\UpdateClientRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:22:25.456Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "GetMultpileWorkResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetMultpileWorkResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\GetMultpileWorkResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetMultpileWorkResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\GetMultpileWorkResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:21:24Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "GetWorkResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetWorkResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\GetWorkResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetWorkResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\GetWorkResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:20:44.476Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "GetClientsResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetClientsResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\GetClientsResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetClientsResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\GetClientsResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:16:29.072Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "GetClientResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetClientResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\GetClientResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetClientResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\GetClientResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T13:16:05.532Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "WorkDto.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\WorkDto.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\WorkDto.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\WorkDto.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\WorkDto.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T20:10:35.95Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "ClientDto.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\ClientDto.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\ClientDto.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\ClientDto.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\ClientDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T20:09:43.412Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "AddClientResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddClientResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\AddClientResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddClientResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\AddClientResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T20:07:57.111Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "AddClientRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddClientRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\AddClientRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddClientRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\AddClientRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T20:06:56.078Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "AddWorkResponse.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddWorkResponse.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\AddWorkResponse.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddWorkResponse.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\AddWorkResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T20:06:14.602Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "AddWorkRequest.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddWorkRequest.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\AddWorkRequest.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddWorkRequest.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\AddWorkRequest.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T20:01:14.913Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "WorkService.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\WorkService.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Services\\WorkService.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\WorkService.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\WorkService.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAwB0AAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T19:47:54.863Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ClientService.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\ClientService.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Services\\ClientService.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\ClientService.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\ClientService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T19:32:02.955Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "WorkRepository.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\WorkRepository.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Repositories\\WorkRepository.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\WorkRepository.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\WorkRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T19:28:32.842Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "ClientRepository.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCUAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T19:23:19.535Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\AppDbContext.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:51:50.353Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IWorkRepository.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\IWorkRepository.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Repositories\\IWorkRepository.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\IWorkRepository.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\IWorkRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:45:11.215Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 4,
               "Title": "IClientRepository.cs",
               "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\IClientRepository.cs",
               "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Repositories\\IClientRepository.cs",
               "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\IClientRepository.cs",
               "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\IClientRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:44:58.256Z"
+              "WhenOpened": "2026-12-05T10:38:14.175Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 2,
               "Title": "IClientService.cs",
               "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\IClientService.cs",
               "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Services\\IClientService.cs",
               "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\IClientService.cs",
               "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\IClientService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:34:24.664Z"
+              "WhenOpened": "2026-12-05T10:38:11.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\ClientService.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Services\\ClientService.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\ClientService.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\ClientService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:38:10.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:37:57.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\AppDbContext.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:27:58.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "JobRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\JobRepository.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Repositories\\JobRepository.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\JobRepository.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\JobRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:24:53.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IJobRepository.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\IJobRepository.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Repositories\\IJobRepository.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Repositories\\IJobRepository.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Repositories\\IJobRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:24:36.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JobService.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\JobService.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Services\\JobService.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\JobService.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\JobService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T10:18:41.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JobMapper.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Mappers\\JobMapper.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Mappers\\JobMapper.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Mappers\\JobMapper.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Mappers\\JobMapper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:29:05.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Job.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Models\\Job.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Models\\Job.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Models\\Job.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Models\\Job.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:27:41.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IJobSevice.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\IJobSevice.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Services\\IJobSevice.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\IJobSevice.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\IJobSevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:27:17.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JobController.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Controllers\\JobController.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Controllers\\JobController.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Controllers\\JobController.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Controllers\\JobController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAwFAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:26:54.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JobDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\JobDto.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\JobDto.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\JobDto.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\JobDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:26:06.553Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "IWorkSevice.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\IWorkSevice.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Services\\IWorkSevice.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Services\\IWorkSevice.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Services\\IWorkSevice.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Title": "UpdateJobRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\UpdateJobRequest.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\UpdateJobRequest.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\UpdateJobRequest.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\UpdateJobRequest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wA0AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T18:34:11.667Z"
+              "WhenOpened": "2026-12-05T09:25:24.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetJobResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetJobResponse.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\GetJobResponse.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetJobResponse.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\GetJobResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:24:58.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GetJobsResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetJobsResponse.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\GetJobsResponse.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\GetJobsResponse.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\GetJobsResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:24:26.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddJobResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddJobResponse.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\AddJobResponse.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddJobResponse.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\AddJobResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:24:08.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddJobRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddJobRequest.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Contracts\\AddJobRequest.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Contracts\\AddJobRequest.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkos\\Contracts\\AddJobRequest.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:23:25.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetJobResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetJobResponse.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\GetJobResponse.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetJobResponse.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\GetJobResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:22:47.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GetJobsResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetJobsResponse.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\GetJobsResponse.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\GetJobsResponse.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\GetJobsResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:22:34.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddJobResponse.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddJobResponse.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\AddJobResponse.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddJobResponse.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\AddJobResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:22:13.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JobDto.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\JobDto.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\JobDto.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\JobDto.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\JobDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:19:16.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateJobRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\UpdateJobRequest.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\UpdateJobRequest.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\UpdateJobRequest.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\UpdateJobRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:18:29.009Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
-              "Title": "Client.cs",
-              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Models\\Client.cs",
-              "RelativeDocumentMoniker": "AutoszereloFeketeAkos\\Models\\Client.cs",
-              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkos\\Models\\Client.cs",
-              "RelativeToolTip": "AutoszereloFeketeAkos\\Models\\Client.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAApAAAAAAAAAA==",
+              "Title": "JobEnums.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\JobEnums.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\JobEnums.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\JobEnums.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\JobEnums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T15:53:52.411Z"
+              "WhenOpened": "2026-12-05T09:17:58.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddJobRequest.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddJobRequest.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosApi.Contracts\\AddJobRequest.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.Contracts\\AddJobRequest.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosApi.Contracts\\AddJobRequest.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:17:19.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AutoszereloRegistrationApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosFrontend\\Services\\AutoszereloRegistrationApiClient.cs",
+              "RelativeDocumentMoniker": "AutoszereloFeketeAkosFrontend\\Services\\AutoszereloRegistrationApiClient.cs",
+              "ToolTip": "C:\\Users\\\u00C1kos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosFrontend\\Services\\AutoszereloRegistrationApiClient.cs",
+              "RelativeToolTip": "AutoszereloFeketeAkosFrontend\\Services\\AutoszereloRegistrationApiClient.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswBIAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:05:06.857Z",
+              "EditorCaption": ""
             }
           ]
         }

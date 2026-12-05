@@ -4,7 +4,7 @@ namespace AutoszereloFeketeAkosApi.Contracts
 {
     public class ClientDto
     {
-        public int ClientNum { get; set; }
+        public Guid ClientNum { get; set; }
 
         public string Name { get; set; }
 

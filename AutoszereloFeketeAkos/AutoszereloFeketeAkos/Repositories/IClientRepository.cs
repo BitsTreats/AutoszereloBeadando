@@ -6,7 +6,7 @@ namespace AutoszereloFeketeAkosApi.Repositories
     {
         Task<List<Client>> GetClientsAsync();
 
-        Task<Client> GetClientAsync(int clientNum);
+        Task<Client> GetClientAsync(Guid clientNum);
 
         void RegisterClient(Client newClient);
 

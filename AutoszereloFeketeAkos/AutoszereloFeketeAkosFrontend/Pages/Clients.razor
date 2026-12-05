@@ -1,0 +1,48 @@
+﻿@page "/clients"
+@using System.Text.Json
+@using AutoszereloFeketeAkosApi.Contracts
+@using AutoszereloFeketeAkosFrontend.Services
+@inject AutoszereloRegistrationApiClient Api
+
+<PageTitle>Clients</PageTitle>
+
+<h1>Clients</h1>
+
+@if (_error is not null)
+{
+    <p role="alert">@_error</p>
+}
+
+<h2></h2>
+
+@code {
+    private IReadOnlyList<ClientDto>? _clients;
+
+    private string? _error;
+
+    private bool _isBusy;
+
+    protected override Task OnInitializedAsync() => LoadClientsAsync();
+
+    private async Task LoadClientsAsync()
+    {
+        if (_isBusy)
+        {
+            return;
+        }
+
+        _isBusy = true;
+        _error = null;
+        _clients = null;
+
+        try
+        {
+            
+        }
+        catch (Exception)
+        {
+            
+            throw;
+        }
+    }
+}

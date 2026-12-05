@@ -9,12 +9,12 @@ namespace AutoszereloFeketeAkosApi
 
         public DbSet<Client> Clients => Set<Client>();
 
-        public DbSet<Work> WorkList => Set<Work>();
+        public DbSet<Job> JobList => Set<Job>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<Client>().HasKey(client => client.ClientNum);
-            modelBuilder.Entity<Work>()
+            modelBuilder.Entity<Job>()
                 .HasOne<Client>();
         }
     }

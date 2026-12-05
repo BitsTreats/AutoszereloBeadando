@@ -6,12 +6,12 @@ namespace AutoszereloFeketeAkosApi.Services
     {
         Task<List<Client>> GetClientsAsync();
 
-        Task<Client> GetClientAsync(int clientNum);
+        Task<Client> GetClientAsync(Guid clientNum);
 
         Task<Client> AddClientAsync(Client newClient);
 
-        Task UpdateClientAsync(int clientNum, Client client);
+        Task UpdateClientAsync(Guid clientNum, Client client);
 
-        Task DeleteClientAsync(int clientNum);
+        Task DeleteClientAsync(Guid clientNum);
     }
 }

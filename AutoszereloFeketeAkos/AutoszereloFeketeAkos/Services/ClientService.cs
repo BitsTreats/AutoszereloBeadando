@@ -30,14 +30,14 @@ namespace AutoszereloFeketeAkosApi.Services
             return newClient;
         }
 
-        public async Task DeleteClientAsync(int clientNum)
+        public async Task DeleteClientAsync(Guid clientNum)
         {
             var clientToDel = await _clientRepository.GetClientAsync(clientNum);
             _clientRepository.RemoveClient(clientToDel);
             await _clientRepository.SaveChangesAsync();
         }
 
-        public async Task<Client> GetClientAsync(int clientNum)
+        public async Task<Client> GetClientAsync(Guid clientNum)
         {
             return await _clientRepository.GetClientAsync(clientNum);
         }
@@ -47,7 +47,7 @@ namespace AutoszereloFeketeAkosApi.Services
             return await _clientRepository.GetClientsAsync();
         }
 
-        public async Task UpdateClientAsync(int clientNum, Client client)
+        public async Task UpdateClientAsync(Guid clientNum, Client client)
         {
             var clientToUpdate = await GetClientAsync(clientNum);
             clientToUpdate.Name = client.Name;

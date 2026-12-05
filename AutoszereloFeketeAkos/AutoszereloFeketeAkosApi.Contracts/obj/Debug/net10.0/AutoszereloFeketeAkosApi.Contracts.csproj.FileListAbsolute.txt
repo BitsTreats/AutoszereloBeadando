@@ -3,3 +3,11 @@ C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloF
 C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.AssemblyInfo.cs
 C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.csproj.CoreCompileInputs.cache
 C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.sourcelink.json
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\bin\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.deps.json
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\bin\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.dll
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\bin\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.pdb
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.dll
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\refint\AutoszereloFeketeAkosApi.Contracts.dll
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\AutoszereloFeketeAkosApi.Contracts.pdb
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\ref\AutoszereloFeketeAkosApi.Contracts.dll
+C:\Users\Ákos\source\repos\AutoszereloBeadando\AutoszereloBeadando\AutoszereloFeketeAkos\AutoszereloFeketeAkosApi.Contracts\obj\Debug\net10.0\Autoszer.139AA2E0.Up2Date

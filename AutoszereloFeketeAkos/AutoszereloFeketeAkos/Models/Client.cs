@@ -6,7 +6,7 @@ namespace AutoszereloFeketeAkosApi.Models
     public class Client
     {
         [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
-        public int ClientNum { get; set; }
+        public Guid ClientNum { get; set; }
         public string Name { get; set; }
         public string Address { get; set; }
 

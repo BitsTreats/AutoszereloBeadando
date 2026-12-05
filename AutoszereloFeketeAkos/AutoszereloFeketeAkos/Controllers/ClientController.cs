@@ -13,9 +13,9 @@ namespace AutoszereloFeketeAkosApi.Controllers
 
         private readonly IClientService _clientService;
 
-        private readonly IWorkSevice _workSevice;
+        private readonly IJobSevice _workSevice;
 
-        public ClientController(ILogger<ClientController> logger, IClientService clientService, IWorkSevice workService)
+        public ClientController(ILogger<ClientController> logger, IClientService clientService, IJobSevice workService)
         {
             _logger = logger;
             _clientService = clientService;
@@ -38,7 +38,7 @@ namespace AutoszereloFeketeAkosApi.Controllers
         }
 
         [HttpGet("{clientId}")]
-        public async Task<ActionResult<GetClientResponse>> GetClient(int clientId)
+        public async Task<ActionResult<GetClientResponse>> GetClient(Guid clientId)
         {
             _logger.LogInformation("Get client by id {@Id} has been recieved.", clientId);
             var client = await _clientService.GetClientAsync(clientId);
@@ -74,14 +74,14 @@ namespace AutoszereloFeketeAkosApi.Controllers
         }
 
         [HttpPut("{clientId}")]
-        public async Task<ActionResult> UpdateClient(int clientId, UpdateClientRequest request)
+        public async Task<ActionResult> UpdateClient(Guid clientId, UpdateClientRequest request)
         {
             await _clientService.UpdateClientAsync(clientId, request.ToClientEntity());
             return NoContent();
         }
 
         [HttpDelete("{clientId}")]
-        public async Task<ActionResult> DeleteClient(int clientId)
+        public async Task<ActionResult> DeleteClient(Guid clientId)
         {
             await _clientService.DeleteClientAsync(clientId);
             return NoContent();

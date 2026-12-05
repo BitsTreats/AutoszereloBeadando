@@ -12,7 +12,7 @@ namespace AutoszereloFeketeAkosApi.Repositories
             _appDbContext = appDbContext;
         }
 
-        public async Task<Client> GetClientAsync(int clientNum)
+        public async Task<Client> GetClientAsync(Guid clientNum)
         {
             return await _appDbContext.Clients
                 .FirstOrDefaultAsync(client => client.ClientNum == clientNum);
