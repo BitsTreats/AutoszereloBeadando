@@ -2,6 +2,6 @@
 {
     public class GetClientsResponse
     {
-        public List<ClientDto> Clients;
+        public List<ClientDto> Clients { get; init; }
     }
 }

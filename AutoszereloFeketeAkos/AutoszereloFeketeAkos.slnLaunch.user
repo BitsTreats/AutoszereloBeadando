@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "AutoszereloFeketeAkos\\AutoszereloFeketeAkosApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AutoszereloFeketeAkosFrontend\\AutoszereloFeketeAkosFrontend.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

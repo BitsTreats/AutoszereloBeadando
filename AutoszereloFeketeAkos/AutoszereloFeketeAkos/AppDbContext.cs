@@ -5,7 +5,7 @@ namespace AutoszereloFeketeAkosApi
 {
     public class AppDbContext : DbContext
     {
-        public AppDbContext(DbContextOptions<AppDbContext> options) { }
+        public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
         public DbSet<Client> Clients => Set<Client>();
 
@@ -15,7 +15,9 @@ namespace AutoszereloFeketeAkosApi
         {
             modelBuilder.Entity<Client>().HasKey(client => client.ClientNum);
             modelBuilder.Entity<Job>()
-                .HasOne<Client>();
+                .HasOne<Client>()
+                .WithMany()
+                .HasForeignKey(job => job.ClientNum);
         }
     }
 }

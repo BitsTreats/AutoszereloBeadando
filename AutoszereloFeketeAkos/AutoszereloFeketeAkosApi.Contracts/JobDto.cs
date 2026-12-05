@@ -5,12 +5,12 @@ namespace AutoszereloFeketeAkosApi.Contracts
 {
     public class JobDto
     {
-        public Guid Id { get; set; }
+        public Guid Id { get; init; }
 
-        public JobEnums.JOBCATEGORY JobCategory;
+        public JobEnums.JOBCATEGORY JobCategory { get; init; }
 
-        public JobEnums.JOBSTATE JobState;
+        public JobEnums.JOBSTATE JobState { get; init; }
 
-        public float JobTimeInHours { get; set; }
+        public float JobTimeInHours { get; init; }
     }
 }

@@ -5,28 +5,28 @@ namespace AutoszereloFeketeAkosApi.Contracts
     public class AddJobRequest
     {
         [Required]
-        public Guid ClientNum { get; set; }
+        public Guid ClientNum { get; init; }
 
         [Required]
         [RegularExpression("[A-Z]{3}-[0-9]{3}")]
-        public string VehicleLicensePlate { get; set; }
+        public string VehicleLicensePlate { get; init; }
 
         [Required]
         [Range(1900, int.MaxValue)]
-        public int VehicleManufacturingYear { get; set; }
+        public int VehicleManufacturingYear { get; init; }
 
         [Required]
-        public JobEnums.JOBCATEGORY JobCategory;
+        public JobEnums.JOBCATEGORY JobCategory { get; init; }
 
-        public string ShortDamageDesc;
+        public string ShortDamageDesc { get; init; }
 
         [Required]
         [Range(1, 10)]
-        public int DamageSeverity;
+        public int DamageSeverity { get; init; }
 
         [Required]
-        public JobEnums.JOBSTATE JobState;
+        public JobEnums.JOBSTATE JobState { get; init; }
 
-        public string JobLog;
+        public string JobLog { get; init; }
     }
 }

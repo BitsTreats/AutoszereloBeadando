@@ -1,7 +1,5 @@
 ﻿@page "/clients"
 @using System.Text.Json
-@using AutoszereloFeketeAkosApi.Contracts
-@using AutoszereloFeketeAkosFrontend.Services
 @inject AutoszereloRegistrationApiClient Api
 
 <PageTitle>Clients</PageTitle>
@@ -13,7 +11,47 @@
     <p role="alert">@_error</p>
 }
 
-<h2></h2>
+@if (_clients is null && _error is null)
+{
+    <p>Loading clients...</p>
+}
+else if (_clients is { Count: 0 })
+{
+    <p>No clients yet.</p>
+}
+else if (_clients is not null)
+{
+    <div class="table-responsive">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Number</th>
+                    <th>Name</th>
+                    <th>Address</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var client in _clients)
+                {
+                    <tr @key="client.ClientNum">
+                        <td>@client.ClientNum</td>
+                        <td>@client.Name</td>
+                        <td>@client.Address</td>
+                        <td>@client.Email</td>
+                        <td>
+                            <button class="btn" type="button" @onclick="() => DeleteClientAsync(client)"
+                                disabled="@_isBusy">
+                                Delete
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
 
 @code {
     private IReadOnlyList<ClientDto>? _clients;
@@ -37,12 +75,41 @@
 
         try
         {
-            
+            _clients = await Api.GetAllClientsAsync();
         }
-        catch (Exception)
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
         {
-            
-            throw;
+
+            _error = $"Could not load clients. {exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+
+    private async Task DeleteClientAsync(ClientDto clientDto)
+    {
+        if (_isBusy || _clients is null)
+        {
+            return;
+        }
+
+        _isBusy = true;
+
+        try
+        {
+            _error = null;
+            await Api.DeleteClientAsync(clientDto.ClientNum);
+            _clients = _clients.Where(client => client.ClientNum != clientDto.ClientNum).ToArray();
+        }
+        catch (HttpRequestException exception)
+        {
+            _error = $"Could not delete client: {exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
         }
     }
 }

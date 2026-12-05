@@ -14,16 +14,16 @@ namespace AutoszereloFeketeAkosApi.Models
         [Range(1900, int.MaxValue)]
         public int VehicleManufacturingYear { get; set; }
 
-        public JobEnums.JOBCATEGORY JobCategory;
+        public JobEnums.JOBCATEGORY JobCategory { get; set; }
 
-        public string ShortDamageDesc;
+        public string ShortDamageDesc { get; set; }
 
         [Range(1, 10)]
-        public int DamageSeverity;
+        public int DamageSeverity { get; set; }
 
-        public JobEnums.JOBSTATE JobState;
+        public JobEnums.JOBSTATE JobState { get; set; }
 
-        public string JobLog;
+        public string JobLog { get; set; }
 
         public bool ChangeJobState(JobEnums.JOBSTATE newState)
         {

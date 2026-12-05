@@ -5,13 +5,13 @@ namespace AutoszereloFeketeAkosApi.Contracts
     public class AddClientRequest
     {
         [Required]
-        public string Name { get; set; }
+        public string Name { get; init; }
 
         [Required]
-        public string Address { get; set; }
+        public string Address { get; init; }
 
         [Required]
         [EmailAddress]
-        public string Email { get; set; }
+        public string Email { get; init; }
     }
 }

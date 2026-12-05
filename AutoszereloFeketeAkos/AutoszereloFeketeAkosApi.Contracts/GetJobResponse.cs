@@ -2,6 +2,6 @@
 {
     public class GetJobResponse
     {
-        public JobDto Job;
+        public JobDto Job { get; init; }
     }
 }

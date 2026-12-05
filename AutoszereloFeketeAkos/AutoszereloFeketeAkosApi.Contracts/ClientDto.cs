@@ -4,13 +4,13 @@ namespace AutoszereloFeketeAkosApi.Contracts
 {
     public class ClientDto
     {
-        public Guid ClientNum { get; set; }
+        public Guid ClientNum { get; init; } 
 
-        public string Name { get; set; }
+        public string Name { get; init; }
 
-        public string Address { get; set; }
+        public string Address { get; init; }
 
         [EmailAddress]
-        public string Email { get; set; }
+        public string Email { get; init; }
     }
 }

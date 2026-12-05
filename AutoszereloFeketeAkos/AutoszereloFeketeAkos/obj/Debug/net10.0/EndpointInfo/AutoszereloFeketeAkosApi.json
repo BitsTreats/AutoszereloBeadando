@@ -1,17 +1,9 @@
 {
-  "openapi": "3.1.1",
+  "openapi": "3.0.4",
   "info": {
-    "title": "AutoszereloFeketeAkosApi | v1",
-    "version": "1.0.0"
+    "title": "AutoszereloFeketeAkosApi",
+    "version": "1.0"
   },
-  "servers": [
-    {
-      "url": "https://localhost:7279"
-    },
-    {
-      "url": "http://localhost:5081"
-    }
-  ],
   "paths": {
     "/Client": {
       "get": {
@@ -62,8 +54,7 @@
                 "$ref": "#/components/schemas/AddClientRequest"
               }
             }
-          },
-          "required": true
+          }
         },
         "responses": {
           "200": {
@@ -160,8 +151,7 @@
                 "$ref": "#/components/schemas/UpdateClientRequest"
               }
             }
-          },
-          "required": true
+          }
         },
         "responses": {
           "200": {
@@ -240,8 +230,7 @@
                 "$ref": "#/components/schemas/AddJobRequest"
               }
             }
-          },
-          "required": true
+          }
         },
         "responses": {
           "200": {
@@ -338,8 +327,7 @@
                 "$ref": "#/components/schemas/UpdateJobRequest"
               }
             }
-          },
-          "required": true
+          }
         },
         "responses": {
           "200": {
@@ -374,22 +362,27 @@
     "schemas": {
       "AddClientRequest": {
         "required": [
-          "name",
           "address",
-          "email"
+          "email",
+          "name"
         ],
         "type": "object",
         "properties": {
           "name": {
+            "minLength": 1,
             "type": "string"
           },
           "address": {
+            "minLength": 1,
             "type": "string"
           },
           "email": {
-            "type": "string"
+            "minLength": 1,
+            "type": "string",
+            "format": "email"
           }
-        }
+        },
+        "additionalProperties": false
       },
       "AddClientResponse": {
         "type": "object",
@@ -398,11 +391,15 @@
             "type": "string",
             "format": "uuid"
           }
-        }
+        },
+        "additionalProperties": false
       },
       "AddJobRequest": {
         "required": [
           "clientNum",
+          "damageSeverity",
+          "jobCategory",
+          "jobState",
           "vehicleLicensePlate",
           "vehicleManufacturingYear"
         ],
@@ -413,20 +410,38 @@
             "format": "uuid"
           },
           "vehicleLicensePlate": {
+            "minLength": 1,
             "pattern": "[A-Z]{3}-[0-9]{3}",
             "type": "string"
           },
           "vehicleManufacturingYear": {
             "maximum": 2147483647,
             "minimum": 1900,
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
+            "type": "integer",
             "format": "int32"
+          },
+          "jobCategory": {
+            "$ref": "#/components/schemas/JOBCATEGORY"
+          },
+          "shortDamageDesc": {
+            "type": "string",
+            "nullable": true
+          },
+          "damageSeverity": {
+            "maximum": 10,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32"
+          },
+          "jobState": {
+            "$ref": "#/components/schemas/JOBSTATE"
+          },
+          "jobLog": {
+            "type": "string",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "AddJobResponse": {
         "type": "object",
@@ -435,7 +450,8 @@
             "type": "string",
             "format": "uuid"
           }
-        }
+        },
+        "additionalProperties": false
       },
       "ClientDto": {
         "type": "object",
@@ -445,15 +461,20 @@
             "format": "uuid"
           },
           "name": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "address": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "email": {
-            "type": "string"
+            "type": "string",
+            "format": "email",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "GetClientResponse": {
         "type": "object",
@@ -461,30 +482,101 @@
           "client": {
             "$ref": "#/components/schemas/ClientDto"
           }
-        }
+        },
+        "additionalProperties": false
       },
       "GetClientsResponse": {
-        "type": "object"
+        "type": "object",
+        "properties": {
+          "clients": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ClientDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
       },
       "GetJobResponse": {
-        "type": "object"
+        "type": "object",
+        "properties": {
+          "job": {
+            "$ref": "#/components/schemas/JobDto"
+          }
+        },
+        "additionalProperties": false
       },
       "GetJobsResponse": {
-        "type": "object"
+        "type": "object",
+        "properties": {
+          "jobs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/JobDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "JOBCATEGORY": {
+        "enum": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "JOBSTATE": {
+        "enum": [
+          1,
+          2,
+          3
+        ],
+        "type": "integer",
+        "format": "int32"
+      },
+      "JobDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "jobCategory": {
+            "$ref": "#/components/schemas/JOBCATEGORY"
+          },
+          "jobState": {
+            "$ref": "#/components/schemas/JOBSTATE"
+          },
+          "jobTimeInHours": {
+            "type": "number",
+            "format": "float"
+          }
+        },
+        "additionalProperties": false
       },
       "UpdateClientRequest": {
         "type": "object",
         "properties": {
           "name": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "address": {
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "email": {
-            "type": "string"
+            "type": "string",
+            "format": "email",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "UpdateJobRequest": {
         "type": "object",
@@ -495,19 +587,37 @@
           },
           "vehicleLicensePlate": {
             "pattern": "[A-Z]{3}-[0-9]{3}",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "vehicleManufacturingYear": {
             "maximum": 2147483647,
             "minimum": 1900,
-            "pattern": "^-?(?:0|[1-9]\\d*)$",
-            "type": [
-              "integer",
-              "string"
-            ],
+            "type": "integer",
             "format": "int32"
+          },
+          "jobCategory": {
+            "$ref": "#/components/schemas/JOBCATEGORY"
+          },
+          "shortDamageDesc": {
+            "type": "string",
+            "nullable": true
+          },
+          "damageSeverity": {
+            "maximum": 10,
+            "minimum": 1,
+            "type": "integer",
+            "format": "int32"
+          },
+          "jobState": {
+            "$ref": "#/components/schemas/JOBSTATE"
+          },
+          "jobLog": {
+            "type": "string",
+            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       }
     }
   },

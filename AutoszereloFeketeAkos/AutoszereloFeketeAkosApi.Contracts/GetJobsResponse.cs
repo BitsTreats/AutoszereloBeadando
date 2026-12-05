@@ -2,6 +2,6 @@
 {
     public class GetJobsResponse
     {
-        public List<JobDto> Jobs;
+        public List<JobDto> Jobs { get; init; }
     }
 }

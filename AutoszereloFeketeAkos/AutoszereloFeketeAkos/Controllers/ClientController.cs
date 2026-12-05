@@ -13,13 +13,13 @@ namespace AutoszereloFeketeAkosApi.Controllers
 
         private readonly IClientService _clientService;
 
-        private readonly IJobSevice _workSevice;
+        private readonly IJobSevice _jobSevice;
 
-        public ClientController(ILogger<ClientController> logger, IClientService clientService, IJobSevice workService)
+        public ClientController(ILogger<ClientController> logger, IClientService clientService, IJobSevice jobService)
         {
             _logger = logger;
             _clientService = clientService;
-            _workSevice = workService;
+            _jobSevice = jobService;
         }
 
         [HttpGet]

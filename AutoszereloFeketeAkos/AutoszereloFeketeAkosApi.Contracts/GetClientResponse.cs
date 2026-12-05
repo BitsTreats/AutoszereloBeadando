@@ -2,6 +2,6 @@
 {
     public class GetClientResponse
     {
-        public ClientDto Client { get; set; }
+        public ClientDto Client { get; init; }
     }
 }

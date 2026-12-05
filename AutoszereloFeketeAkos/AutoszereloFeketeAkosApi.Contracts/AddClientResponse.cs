@@ -2,6 +2,6 @@
 {
     public class AddClientResponse
     {
-        public Guid ClientNum { get; set; }
+        public Guid ClientNum { get; init; }
     }
 }
