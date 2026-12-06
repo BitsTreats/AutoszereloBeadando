@@ -2,6 +2,38 @@
   "version": 4,
   "targets": {
     "net10.0": {
+      "Blazor.LocalStorage.WebAssembly/10.1.0": {
+        "type": "package",
+        "dependencies": {
+          "Blazor.Serialization": "10.1.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.0",
+          "Microsoft.Extensions.Primitives": "10.0.0",
+          "Microsoft.JSInterop": "10.0.0"
+        },
+        "compile": {
+          "lib/net10.0/Blazor.LocalStorage.WebAssembly.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Blazor.LocalStorage.WebAssembly.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Blazor.Serialization/10.1.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Blazor.Serialization.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Blazor.Serialization.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.AspNetCore.App.Internal.Assets/10.0.14": {
         "type": "package",
         "build": {
@@ -539,6 +571,38 @@
       }
     },
     "net10.0/browser-wasm": {
+      "Blazor.LocalStorage.WebAssembly/10.1.0": {
+        "type": "package",
+        "dependencies": {
+          "Blazor.Serialization": "10.1.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.0",
+          "Microsoft.Extensions.Primitives": "10.0.0",
+          "Microsoft.JSInterop": "10.0.0"
+        },
+        "compile": {
+          "lib/net10.0/Blazor.LocalStorage.WebAssembly.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Blazor.LocalStorage.WebAssembly.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Blazor.Serialization/10.1.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Blazor.Serialization.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Blazor.Serialization.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.AspNetCore.App.Internal.Assets/10.0.14": {
         "type": "package",
         "build": {
@@ -1077,6 +1141,46 @@
     }
   },
   "libraries": {
+    "Blazor.LocalStorage.WebAssembly/10.1.0": {
+      "sha512": "/6BFUCCPlmJ9pbRtAHY/NQuY39btt8VOtHknoKED5cRtkyXibsWQE9x3kQmTo1zZma/dHCZBLZ8pTAZH2dZxtQ==",
+      "type": "package",
+      "path": "blazor.localstorage.webassembly/10.1.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.md",
+        "blazor.localstorage.webassembly.10.1.0.nupkg.sha512",
+        "blazor.localstorage.webassembly.nuspec",
+        "lib/net10.0/Blazor.LocalStorage.WebAssembly.dll",
+        "lib/net10.0/Blazor.LocalStorage.WebAssembly.xml",
+        "lib/net8.0/Blazor.LocalStorage.WebAssembly.dll",
+        "lib/net8.0/Blazor.LocalStorage.WebAssembly.xml",
+        "lib/net9.0/Blazor.LocalStorage.WebAssembly.dll",
+        "lib/net9.0/Blazor.LocalStorage.WebAssembly.xml",
+        "logo.png"
+      ]
+    },
+    "Blazor.Serialization/10.1.0": {
+      "sha512": "9WrypLtmJ1QMBFZAsQzXQrIcpXT2HvLkt3IGeYi0HHUYT3FvhBbTigbNe2tVdhYWxsfuvg4MW+B+rfdFPanBtQ==",
+      "type": "package",
+      "path": "blazor.serialization/10.1.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "README.md",
+        "blazor.serialization.10.1.0.nupkg.sha512",
+        "blazor.serialization.nuspec",
+        "lib/net10.0/Blazor.Serialization.dll",
+        "lib/net10.0/Blazor.Serialization.xml",
+        "lib/net8.0/Blazor.Serialization.dll",
+        "lib/net8.0/Blazor.Serialization.xml",
+        "lib/net9.0/Blazor.Serialization.dll",
+        "lib/net9.0/Blazor.Serialization.xml",
+        "logo.png"
+      ]
+    },
     "Microsoft.AspNetCore.App.Internal.Assets/10.0.14": {
       "sha512": "T1IOYbID1msKjQEh684HebnN+Xnq/pocMXDukOMZtzzPTf9c4/30+/JndM/1txrqwuSYqWvLiAQWzu4U93cshw==",
       "type": "package",
@@ -2104,6 +2208,7 @@
   "projectFileDependencyGroups": {
     "net10.0": [
       "AutoszereloFeketeAkosApi.Contracts >= 1.0.0",
+      "Blazor.LocalStorage.WebAssembly >= 10.1.0",
       "Microsoft.AspNetCore.App.Internal.Assets >= 10.0.14",
       "Microsoft.AspNetCore.Components.WebAssembly >= 10.0.14",
       "Microsoft.AspNetCore.Components.WebAssembly.DevServer >= 10.0.14",
@@ -2167,6 +2272,10 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
+          "Blazor.LocalStorage.WebAssembly": {
+            "target": "Package",
+            "version": "[10.1.0, )"
+          },
           "Microsoft.AspNetCore.App.Internal.Assets": {
             "suppressParent": "All",
             "target": "Package",

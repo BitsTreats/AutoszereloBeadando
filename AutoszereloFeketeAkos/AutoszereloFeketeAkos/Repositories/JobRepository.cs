@@ -17,16 +17,16 @@ namespace AutoszereloFeketeAkosApi.Repositories
             return await _appDbContext.JobList.AsNoTracking().ToListAsync();
         }
 
-        public async Task<Job> GetJobByIdAsync(Guid clientNum)
-        {
-            return await _appDbContext.JobList
-                .FirstOrDefaultAsync(job => job.ClientNum == clientNum);
-        }
-
-        public async Task<Job> GetJobByClientNumAsync(Guid jobId)
+        public async Task<Job> GetJobByIdAsync(Guid jobId)
         {
             return await _appDbContext.JobList
                 .FirstOrDefaultAsync(job => job.Id == jobId);
+        }
+
+        public async Task<Job> GetJobByClientNumAsync(Guid clientNum)
+        {
+            return await _appDbContext.JobList
+                .FirstOrDefaultAsync(job => job.ClientNum == clientNum);
         }
 
         public void RegisterJob(Job newJob)

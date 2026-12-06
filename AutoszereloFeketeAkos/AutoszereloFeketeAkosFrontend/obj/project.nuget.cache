@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "kmKTlDa0gfU=",
+  "dgSpecHash": "2ldmOWdB/AY=",
   "success": true,
   "projectFilePath": "C:\\Users\\Ákos\\source\\repos\\AutoszereloBeadando\\AutoszereloBeadando\\AutoszereloFeketeAkos\\AutoszereloFeketeAkosFrontend\\AutoszereloFeketeAkosFrontend.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\Ákos\\.nuget\\packages\\blazor.localstorage.webassembly\\10.1.0\\blazor.localstorage.webassembly.10.1.0.nupkg.sha512",
+    "C:\\Users\\Ákos\\.nuget\\packages\\blazor.serialization\\10.1.0\\blazor.serialization.10.1.0.nupkg.sha512",
     "C:\\Users\\Ákos\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.14\\microsoft.aspnetcore.app.internal.assets.10.0.14.nupkg.sha512",
     "C:\\Users\\Ákos\\.nuget\\packages\\microsoft.aspnetcore.authorization\\10.0.14\\microsoft.aspnetcore.authorization.10.0.14.nupkg.sha512",
     "C:\\Users\\Ákos\\.nuget\\packages\\microsoft.aspnetcore.components\\10.0.14\\microsoft.aspnetcore.components.10.0.14.nupkg.sha512",

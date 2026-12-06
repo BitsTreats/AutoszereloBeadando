@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "AutoszereloFeketeAkosFrontend",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-5T//hElLr39WC8uUxjQ+pi8AZj1GhrhVhpfTVFS5u64=",
+    "hash": "sha256-AepvxyNmktSM8/NwoPIV39acL6+0Kb7JBvJQ7M5BXoM=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.bjoj0wmylw.js"
@@ -58,6 +58,18 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       }
     ],
     "assembly": [
+      {
+        "virtualPath": "Blazor.LocalStorage.WebAssembly.wasm",
+        "name": "Blazor.LocalStorage.WebAssembly.cx7ycj2fyc.wasm",
+        "hash": "sha256-oPRL4Holsv08P6D+3KUXJbMg0XXhDQujVKZVbfmaxSw=",
+        "cache": "force-cache"
+      },
+      {
+        "virtualPath": "Blazor.Serialization.wasm",
+        "name": "Blazor.Serialization.vs1swl9qgn.wasm",
+        "hash": "sha256-H5yNLSqL3MtK7BzjME1+O6UvBMiZUd5s5lMBT2cM6AM=",
+        "cache": "force-cache"
+      },
       {
         "virtualPath": "Microsoft.AspNetCore.Authorization.wasm",
         "name": "Microsoft.AspNetCore.Authorization.wtuaf1iwft.wasm",
@@ -1236,8 +1248,8 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "AutoszereloFeketeAkosApi.Contracts.wasm",
-        "name": "AutoszereloFeketeAkosApi.Contracts.vek3ejiel1.wasm",
-        "hash": "sha256-FyTjMPjcgzMrB10nCjOM7kA9KDiQzZrgeYEjNJt66AE=",
+        "name": "AutoszereloFeketeAkosApi.Contracts.8g90j7v9hz.wasm",
+        "hash": "sha256-KDHure1rmn6HGoehMJKYCtLRgwgIMwMQzBXR8uRB7cE=",
         "cache": "force-cache"
       },
       {
@@ -1248,22 +1260,22 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "AutoszereloFeketeAkosFrontend.wasm",
-        "name": "AutoszereloFeketeAkosFrontend.cx5eahcf0c.wasm",
-        "hash": "sha256-gMPpphxxr1pIPb9SONU0mwpBXrwGwyDMahs4p2FeL+I=",
+        "name": "AutoszereloFeketeAkosFrontend.50rl3n0r1k.wasm",
+        "hash": "sha256-CyWt5tyAeBGA3MmDlrV5NSvEFpyUB149K1uGnOIWuOY=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "AutoszereloFeketeAkosApi.Contracts.pdb",
-        "name": "AutoszereloFeketeAkosApi.Contracts.7qy98e57gy.pdb",
-        "hash": "sha256-DyjQ6E9hevVAuPaB+Dh3Hj8selc3awhdzXHte9aBQLQ=",
+        "name": "AutoszereloFeketeAkosApi.Contracts.t58opjhlbd.pdb",
+        "hash": "sha256-r4tpcETKxC/IuQ/hLObcDZRk9gZJYu0M2ifh/dqmOK4=",
         "cache": "force-cache"
       },
       {
         "virtualPath": "AutoszereloFeketeAkosFrontend.pdb",
-        "name": "AutoszereloFeketeAkosFrontend.lke1p4lnml.pdb",
-        "hash": "sha256-+6YVdg7wtonVeKz5hmIeAsMLWw1DGFkUNlyAPgK9CC8=",
+        "name": "AutoszereloFeketeAkosFrontend.095lgm7nf6.pdb",
+        "hash": "sha256-LJrErRdaotukYgjL3TTtHZzyflsUhUj770OJvWAIEpA=",
         "cache": "force-cache"
       }
     ],

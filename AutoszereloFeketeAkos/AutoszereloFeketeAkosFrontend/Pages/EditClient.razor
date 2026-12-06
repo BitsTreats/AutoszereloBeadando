@@ -1,0 +1,137 @@
+﻿@page "/editClient"
+@inject AutoszereloRegistrationApiClient Api
+@inject ILocalStorageService LocalStorage
+@inject NavigationManager Navigation
+
+<PageTitle>Carmechanic Portal</PageTitle>
+
+<h1>Carmechanic Portal</h1>
+
+<h2> Edit client </h2>
+
+@if (_message is not null)
+{
+    <p role="status">@_message</p>
+}
+@if (_error is not null)
+{
+    <p role="alert">@_error</p>
+}
+
+@if (_currentClient is null && _error is null)
+{
+    <p>Loading client...</p>
+}
+else if (_currentClient is not null)
+{
+    <EditForm Model="_client" OnValidSubmit="UpdateClientAsync">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label for="client-name">Name</label>
+            <InputText placeholder="@_currentClient.Name" id="client-name" class="form-control" @bind-Value="_client.Name" />
+        </div>
+        <div class="mb-3">
+            <label for="client-address">Address</label>
+            <InputText placeholder="@_currentClient.Address" id="client-address" class="form-control" @bind-Value="_client.Address" />
+        </div>
+        <div class="mb-3">
+            <label for="client-email">Email</label>
+            <InputText placeholder="@_currentClient.Email" id="client-email" class="form-control" @bind-Value="_client.EmailAddress" />
+        </div>
+        <button class="btn btn-outline-success" type="submit" disabled="@_isBusy">Update client</button>
+    </EditForm>
+}
+
+@code
+{
+    private static ClientDto _currentClient = new();
+
+    private ClientForm _client = new();
+
+    private string? _message;
+
+    private string? _error;
+
+    private bool _isBusy;
+
+    protected override Task OnInitializedAsync() => LoadClientAsync();
+
+    private async Task LoadClientAsync()
+    {
+        if (_isBusy)
+        {
+            return;
+        }
+
+        _isBusy = true;
+        _error = null;
+        _currentClient = null;
+
+        try
+        {
+            _currentClient = await Api.GetClientById(LocalStorage.GetItem<Guid>("clientToEdit"));
+
+            _client.Name = _currentClient.Name;
+            _client.Address = _currentClient.Address;
+            _client.EmailAddress = _currentClient.Email;
+        }
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
+        {
+            _error = $"Could not load clients. {exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+
+    private async Task UpdateClientAsync()
+    {
+        if (_isBusy)
+        {
+            return;
+        }
+
+        _isBusy = true;
+        _error = null;
+        _message = null;
+
+        try
+        {
+            await Api.UpdateClientAsync(_currentClient.ClientNum,
+                new UpdateClientRequest
+                {
+                    Name = _client.Name,
+                    Address = _client.Address,
+                    Email = _client.EmailAddress
+                }
+            );
+            _client = new ClientForm();
+            _message = "Client added.";
+
+            Navigation.NavigateTo("/clients");
+        }
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
+        {
+            _error = $"Could not add client: {exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+
+    private class ClientForm
+    {
+        
+        public string Name { get; set; }
+
+        
+        public string Address { get; set; }
+
+        [EmailAddress]
+        public string EmailAddress { get; set; }
+    }
+}

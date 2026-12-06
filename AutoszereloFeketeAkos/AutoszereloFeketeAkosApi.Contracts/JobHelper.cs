@@ -9,10 +9,10 @@ namespace AutoszereloFeketeAkosApi.Contracts
     {
         public enum JOBCATEGORY
         {
-            KAROSSZÉRIA,
-            MOTOR,
-            FUTOMU,
-            FEKBERENDEZES
+            BODY,
+            ENGINE,
+            CHASSIS,
+            BRAKES
         }
 
         public enum JOBSTATE
@@ -33,16 +33,16 @@ namespace AutoszereloFeketeAkosApi.Contracts
 
             switch (JobCategory)
             {
-                case JobHelper.JOBCATEGORY.KAROSSZÉRIA:
+                case JobHelper.JOBCATEGORY.BODY:
                     categoryVal = 3;
                     break;
-                case JobHelper.JOBCATEGORY.MOTOR:
+                case JobHelper.JOBCATEGORY.ENGINE:
                     categoryVal = 8;
                     break;
-                case JobHelper.JOBCATEGORY.FUTOMU:
+                case JobHelper.JOBCATEGORY.CHASSIS:
                     categoryVal = 6;
                     break;
-                case JobHelper.JOBCATEGORY.FEKBERENDEZES:
+                case JobHelper.JOBCATEGORY.BRAKES:
                     categoryVal = 4;
                     break;
                 default:

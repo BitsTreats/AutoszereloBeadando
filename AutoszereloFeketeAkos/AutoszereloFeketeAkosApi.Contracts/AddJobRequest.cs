@@ -6,7 +6,7 @@ namespace AutoszereloFeketeAkosApi.Contracts
     {
         [Required]
         public Guid ClientNum { get; init; }
-
+        
         [Required]
         [RegularExpression("[A-Z]{3}-[0-9]{3}")]
         public string VehicleLicensePlate { get; init; }
@@ -18,6 +18,7 @@ namespace AutoszereloFeketeAkosApi.Contracts
         [Required]
         public JobHelper.JOBCATEGORY JobCategory { get; init; }
 
+        [Required]
         public string ShortDamageDesc { get; init; }
 
         [Required]
@@ -27,6 +28,7 @@ namespace AutoszereloFeketeAkosApi.Contracts
         [Required]
         public JobHelper.JOBSTATE JobState { get; init; }
 
+        [Required]
         public string JobLog { get; init; }
     }
 }

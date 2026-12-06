@@ -1,6 +1,8 @@
 ﻿@page "/jobs"
 @inject HttpClient Http
 @inject AutoszereloRegistrationApiClient Api
+@inject ILocalStorageService LocalStorage
+@inject NavigationManager Navigation
 
 <PageTitle>Jobs</PageTitle>
 
@@ -23,27 +25,44 @@ else if (_jobs is { Count: 0 })
 }
 else
 {
-    <table class="table-responsive">
-        <thead>
-            <tr>
-                <th>Date</th>
-                <th aria-label="Temperature in Celsius">Temp. (C)</th>
-                <th aria-label="Temperature in Fahrenheit">Temp. (F)</th>
-                <th>Summary</th>
-            </tr>
-        </thead>
-        <tbody>
-            @foreach (var job in _jobs)
-            {
+    <div class="table-responsive">
+        <table class="table">
+            <thead>
                 <tr>
-                    <td>@job.Id</td>
-                    <td>@job.JobCategory</td>
-                    <td>@job.JobState</td>
-                    <td>@JobHelper.JobHourEstimation(job.VehicleManufacturingYear, job.JobCategory, job.DamageSeverity, _jobs.Count)</td>
+                    <th>Client number</th>
+                    <th>Job id</th>
+                    <th>Job category</th>
+                    <th>Job state</th>
+                    <th>Estimated job time (in hours)</th>
+                    <th>Actions</th>
                 </tr>
-            }
-        </tbody>
-    </table>
+            </thead>
+            <tbody>
+                @foreach (var job in _jobs)
+                {
+                    <tr>
+                        <td>@job.ClientNum</td>
+                        <td>@job.Id</td>
+                        <td>@job.JobCategory</td>
+                        <td>@job.JobState</td>
+                        <td>@JobHelper.JobHourEstimation(job.VehicleManufacturingYear, job.JobCategory, job.DamageSeverity, _jobs.Count)</td>
+                        <td>
+                            <button class="btn btn-warning" @onclick="@(() => { LocalStorage.SetItem("jobToEdit", job.Id); Navigation.NavigateTo("/editJob"); })">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-wrench" viewBox="0 0 16 16">
+                                    <path d="M.102 2.223A3.004 3.004 0 0 0 3.78 5.897l6.341 6.252A3.003 3.003 0 0 0 13 16a3 3 0 1 0-.851-5.878L5.897 3.781A3.004 3.004 0 0 0 2.223.1l2.141 2.142L4 4l-1.757.364zm13.37 9.019.528.026.287.445.445.287.026.529L15 13l-.242.471-.026.529-.445.287-.287.445-.529.026L13 15l-.471-.242-.529-.026-.287-.445-.445-.287-.026-.529L11 13l.242-.471.026-.529.445-.287.287-.445.529-.026L13 11z" />
+                                </svg>
+                            </button>
+                            <button class="btn btn-danger" @onclick="() => DeleteJobAsync(job)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash3-fill" viewBox="0 0 16 16">
+                                    <path d="M11 1.5v1h3.5a.5.5 0 0 1 0 1h-.538l-.853 10.66A2 2 0 0 1 11.115 16h-6.23a2 2 0 0 1-1.994-1.84L2.038 3.5H1.5a.5.5 0 0 1 0-1H5v-1A1.5 1.5 0 0 1 6.5 0h3A1.5 1.5 0 0 1 11 1.5m-5 0v1h4v-1a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5M4.5 5.029l.5 8.5a.5.5 0 1 0 .998-.06l-.5-8.5a.5.5 0 1 0-.998.06m6.53-.528a.5.5 0 0 0-.528.47l-.5 8.5a.5.5 0 0 0 .998.058l.5-8.5a.5.5 0 0 0-.47-.528M8 4.5a.5.5 0 0 0-.5.5v8.5a.5.5 0 0 0 1 0V5a.5.5 0 0 0-.5-.5" />
+                                </svg>
+                            </button>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
 }
 
 @code {
@@ -73,6 +92,31 @@ else
         catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
         {
             _error = $"Could not load ongoing jobs: ${exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+
+    private async Task DeleteJobAsync(JobDto jobDto)
+    {
+        if (_isBusy || _jobs is null)
+        {
+            return;
+        }
+
+        _isBusy = true;
+
+        try
+        {
+            _error = null;
+            await Api.DeleteJobAsync(jobDto.Id);
+            _jobs = _jobs.Where(job => job.Id != jobDto.Id).ToArray();
+        }
+        catch (HttpRequestException exception)
+        {
+            _error = $"Could not delete job: {exception.Message}";
         }
         finally
         {

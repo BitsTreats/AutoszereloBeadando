@@ -34,9 +34,15 @@ namespace AutoszereloFeketeAkosApi.Mappers
         public static JobDto ToDto(this Job entity) =>
             new()
             {
+                ClientNum = entity.ClientNum,
                 Id = entity.Id,
                 JobCategory = entity.JobCategory,
-                JobState = entity.JobState
+                JobState = entity.JobState,
+                DamageSeverity = entity.DamageSeverity,
+                ShortDamageDesc = entity.ShortDamageDesc,
+                JobLog = entity.JobLog,
+                VehicleLicensePlate = entity.VehicleLicensePlate,
+                VehicleManufacturingYear = entity.VehicleManufacturingYear
             };
 
         public static List<JobDto> ToDto(this List<Job> entity) =>

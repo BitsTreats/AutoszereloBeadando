@@ -361,25 +361,20 @@
   "components": {
     "schemas": {
       "AddClientRequest": {
-        "required": [
-          "address",
-          "email",
-          "name"
-        ],
         "type": "object",
         "properties": {
           "name": {
-            "minLength": 1,
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "address": {
-            "minLength": 1,
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "email": {
-            "minLength": 1,
             "type": "string",
-            "format": "email"
+            "format": "email",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -395,14 +390,6 @@
         "additionalProperties": false
       },
       "AddJobRequest": {
-        "required": [
-          "clientNum",
-          "damageSeverity",
-          "jobCategory",
-          "jobState",
-          "vehicleLicensePlate",
-          "vehicleManufacturingYear"
-        ],
         "type": "object",
         "properties": {
           "clientNum": {
@@ -410,9 +397,9 @@
             "format": "uuid"
           },
           "vehicleLicensePlate": {
-            "minLength": 1,
             "pattern": "[A-Z]{3}-[0-9]{3}",
-            "type": "string"
+            "type": "string",
+            "nullable": true
           },
           "vehicleManufacturingYear": {
             "maximum": 2147483647,

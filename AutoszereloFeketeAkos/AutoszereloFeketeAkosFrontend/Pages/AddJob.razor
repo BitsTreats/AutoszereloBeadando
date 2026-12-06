@@ -19,21 +19,55 @@
     <ValidationSummary />
 
     <div class="mb-3">
-        <label>Client</label>
-        <select class="dropdown" @bind="_job.ClientNum">
-            @foreach (var client in _clients)
+        <label>Client:</label>
+            @if (_clients is null && _error is null)
             {
-                <option class="dropdown-item" value="@client.ClientNum">@client.Name</option>
+                <p>Loading clients...</p>
             }
-        </select>
+            else if (_clients is { Count: 0 })
+            {
+                <p>No clients yet.</p>
+            }
+            else if (_clients is not null)
+            {
+                <select class="dropdown form-control" @bind="_job.ClientNum">
+                    <option class="dropdown-item" value="" disabled selected>-- Choose a client --</option>
+                    @foreach (var client in _clients)
+                    {
+                        <option class="dropdown-item" value="@client.ClientNum">@client.Name</option>
+                    }
+                </select>
+            }
     </div>
     <div class="mb-3">
-        <label for="vehicle-licenceplate">Vehicle Licenceplate</label>
+        <label for="vehicle-licenceplate">Vehicle Licenceplate:</label>
         <InputText id="vehicle-licenceplate" class="form-control" @bind-Value="_job.VehicleLicensePlate"/> 
     </div>
     <div class="mb-3">
-        <label for="vehicle-manufacturing-year">Vehicle manufacturing year</label>
-        <InputNumber id="vehicle-manufacturing-year" @bind-Value="_job.VehicleManufacturingYear"/>
+        <label for="vehicle-manufacturing-year">Vehicle manufacturing year:</label>
+        <InputNumber class="form-control" id="vehicle-manufacturing-year" @bind-Value="_job.VehicleManufacturingYear" />
+    </div>
+    <div class="mb-3">
+        <label>Job category:</label>
+        <select class="dropdown form-control" @bind="_job.JobCategory">
+            <option class="dropdown-item" value="" disabled selected> -- Choose a category --</option>
+            <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.BRAKES">@JobHelper.JOBCATEGORY.BRAKES</option>
+            <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.CHASSIS">@JobHelper.JOBCATEGORY.CHASSIS</option>
+            <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.BODY">@JobHelper.JOBCATEGORY.BODY</option>
+            <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.ENGINE">@JobHelper.JOBCATEGORY.ENGINE</option>
+        </select>
+    </div>
+    <div class="mb-3">
+        <label for="short-damage-desc">Short damage description:</label>
+        <InputText class="form-control" id="short-damage-desc" @bind-Value="_job.ShortDamageDesc" />
+    </div>
+    <div class="mb-3">
+        <label for="damage-severity">Damage severity:</label>
+        <InputNumber class="form-control" id="damage-severity" @bind-Value="_job.DamageSeverity" />
+    </div>
+    <div class="mb-3">
+        <label for="job-log">Job log:</label>
+        <InputText class="form-control" id="job-log" @bind-Value="_job.JobLog" />
     </div>
 
     <button class="btn btn-outline-success" type="submit" disabled="@_isBusy">Reister job</button>
@@ -70,6 +104,13 @@
                 new AddJobRequest
                 {
                     ClientNum = _job.ClientNum,
+                    DamageSeverity = _job.DamageSeverity,
+                    JobCategory = _job.JobCategory,
+                    JobLog = _job.JobLog,
+                    JobState = _job.JobState,
+                    ShortDamageDesc = _job.ShortDamageDesc,
+                    VehicleLicensePlate = _job.VehicleLicensePlate,
+                    VehicleManufacturingYear = _job.VehicleManufacturingYear
                 }
             );
             _job = new JobForm();
@@ -87,29 +128,30 @@
 
     private class JobForm
     {
-        [Required]
+        
         public Guid ClientNum { get; set; }
 
-        [Required]
+        
         [RegularExpression(@"[A-Z]{3}-[0-9]{3}", ErrorMessage = "Not a valid licenceplate.")]
         public string VehicleLicensePlate { get; set; }
 
         [Range(1900, int.MaxValue), Required]
         public int VehicleManufacturingYear { get; set; }
 
-        [Required]
+        
         public JobHelper.JOBCATEGORY JobCategory { get; set; }
 
-        [Required]
+        
         public string ShortDamageDesc { get; set; }
 
-        [Range(1, 10), Required]
+        
+        [Range(1, 10)]
         public int DamageSeverity { get; set; }
 
-        [Required]
-        public JobHelper.JOBSTATE JobState { get; set; }
+        
+        public JobHelper.JOBSTATE JobState { get; set; } = JobHelper.JOBSTATE.PREPARING;
 
-        public string JobLog { get; set; }
+        public string JobLog { get; set; } = string.Empty;
     }
 
     private async Task LoadClientsAsync()

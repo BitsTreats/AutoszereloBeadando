@@ -1,0 +1,202 @@
+﻿@page "/editJob"
+@inject AutoszereloRegistrationApiClient Api
+@inject ILocalStorageService LocalStorage
+@inject NavigationManager Navigation
+
+<PageTitle>Carmechanic Portal</PageTitle>
+
+<h2> Edit job </h2>
+
+@if (_message is not null)
+{
+    <p role="status">@_message</p>
+}
+@if (_error is not null)
+{
+    <p role="alert">@_error</p>
+}
+
+@if (_currentJob is null && _error is null)
+{
+    <p>Loading job...</p>
+}
+else if (_currentJob is not null)
+{
+    <EditForm Model="_job" OnValidSubmit="UpdateJobAsync">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label for="vehicle-licenceplate">Vehicle Licenceplate:</label>
+            <InputText placeholder="@_currentJob.VehicleLicensePlate" id="vehicle-licenceplate" class="form-control" @bind-Value="_job.VehicleLicensePlate" />
+        </div>
+        <div class="mb-3">
+            <label for="vehicle-manufacturing-year">Vehicle manufacturing year:</label>
+            <InputNumber placeholder="@_currentJob.VehicleManufacturingYear" class="form-control" id="vehicle-manufacturing-year" @bind-Value="_job.VehicleManufacturingYear" />
+        </div>
+        <div class="mb-3">
+            <label>Job category:</label>
+            <select class="dropdown form-control" @bind="_job.JobCategory">
+                <option class="dropdown-item" value="" disabled selected> -- Choose a category --</option>
+                <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.BRAKES">@JobHelper.JOBCATEGORY.BRAKES</option>
+                <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.CHASSIS">@JobHelper.JOBCATEGORY.CHASSIS</option>
+                <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.BODY">@JobHelper.JOBCATEGORY.BODY</option>
+                <option class="dropdown-item" value="@JobHelper.JOBCATEGORY.ENGINE">@JobHelper.JOBCATEGORY.ENGINE</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="short-damage-desc">Short damage description:</label>
+            <InputText placeholder="@_currentJob.ShortDamageDesc" class="form-control" id="short-damage-desc" @bind-Value="_job.ShortDamageDesc" />
+        </div>
+        <div class="mb-3">
+            <label for="damage-severity">Damage severity:</label>
+            <InputNumber placeholder="@_currentJob.DamageSeverity" class="form-control" id="damage-severity" @bind-Value="_job.DamageSeverity" />
+        </div>
+        <div class="mb-3">
+            <label for="job-log">Job log:</label>
+            <InputText placeholder="@_currentJob.JobLog" class="form-control" id="job-log" @bind-Value="_job.JobLog" />
+        </div>
+
+        <button class="btn btn-outline-success" type="submit" disabled="@_isBusy">Update job</button>
+    </EditForm>
+}
+
+@code
+{
+    private static JobDto _currentJob = new();
+
+    private JobForm _job = new();
+
+    private IReadOnlyList<ClientDto>? _clients;
+
+    private string? _message;
+
+    private string? _error;
+
+    private bool _isBusy;
+
+    protected override Task OnInitializedAsync() => LoadJobAsync();
+
+    private async Task LoadJobAsync()
+    {
+        if (_isBusy)
+        {
+            return;
+        }
+
+        _isBusy = true;
+        _error = null;
+        _currentJob = null;
+
+        try
+        {
+            _currentJob = await Api.GetJobById(LocalStorage.GetItem<Guid>("jobToEdit"));
+
+            _job.ClientNum = _currentJob.ClientNum;
+            _job.DamageSeverity = _currentJob.DamageSeverity;
+            _job.JobCategory = _currentJob.JobCategory;
+            _job.JobLog = _currentJob.JobLog;
+            _job.JobState = _currentJob.JobState;
+            _job.ShortDamageDesc = _currentJob.ShortDamageDesc;
+            _job.VehicleLicensePlate = _currentJob.VehicleLicensePlate;
+            _job.VehicleManufacturingYear = _currentJob.VehicleManufacturingYear;
+        }
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
+        {
+            _error = $"Could not load ongoing jobs: ${exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+
+    private async Task UpdateJobAsync()
+    {
+        if (_isBusy)
+        {
+            return;
+        }
+
+        _isBusy = true;
+        _error = null;
+        _message = null;
+
+        try
+        {
+            await Api.UpdateJobAsync(_currentJob.Id,
+                new UpdateJobRequest
+                {
+                    ClientNum = _job.ClientNum,
+                    DamageSeverity = _job.DamageSeverity,
+                    JobCategory = _job.JobCategory,
+                    JobLog = _job.JobLog,
+                    JobState = _job.JobState,
+                    ShortDamageDesc = _job.ShortDamageDesc,
+                    VehicleLicensePlate = _job.VehicleLicensePlate,
+                    VehicleManufacturingYear = _job.VehicleManufacturingYear
+                }
+            );
+            _job = new JobForm();
+            _message = "Job added.";
+
+            Navigation.NavigateTo("/jobs");
+        }
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
+        {
+            _error = $"Could not add job: {exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+
+    private class JobForm
+    {
+        public Guid ClientNum { get; set; } = _currentJob.ClientNum;
+
+        [RegularExpression(@"[A-Z]{3}-[0-9]{3}", ErrorMessage = "Not a valid licenceplate.")]
+        public string VehicleLicensePlate { get; set; }
+
+        [Range(1900, int.MaxValue)]
+        public int VehicleManufacturingYear { get; set; }
+
+        public JobHelper.JOBCATEGORY JobCategory { get; set; }
+
+        public string ShortDamageDesc { get; set; }
+
+        [Range(1, 10)]
+        public int DamageSeverity { get; set; }
+        
+        public JobHelper.JOBSTATE JobState { get; set; }
+
+        public string JobLog { get; set; }
+    }
+
+    private async Task LoadClientsAsync()
+    {
+        if (_isBusy)
+        {
+            return;
+        }
+
+        _isBusy = true;
+        _error = null;
+        _clients = null;
+
+        try
+        {
+            _clients = await Api.GetAllClientsAsync();
+        }
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
+        {
+
+            _error = $"Could not load clients. {exception.Message}";
+        }
+        finally
+        {
+            _isBusy = false;
+        }
+    }
+}
