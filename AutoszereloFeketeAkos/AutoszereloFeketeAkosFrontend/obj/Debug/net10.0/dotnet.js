@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "AutoszereloFeketeAkosFrontend",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-gZNBTdVe8PMhY3WRgDDl0/tVdG4Z14ik+QdQDQhRChE=",
+    "hash": "sha256-YUUXnkowcrxMnfNSIOiYD4CdQCrnRR+ylD5mZJdXb0I=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.bjoj0wmylw.js"
@@ -1260,8 +1260,8 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "AutoszereloFeketeAkosFrontend.wasm",
-        "name": "AutoszereloFeketeAkosFrontend.zxr6qa60s4.wasm",
-        "hash": "sha256-9/R/JU5PPH45csa6f86+JjDJizpyGNgw0Wq33OCNirQ=",
+        "name": "AutoszereloFeketeAkosFrontend.hzf1i06raj.wasm",
+        "hash": "sha256-04Yw6YbQl+DAdP7CvtZpVAeQrqWnNlXqN28uNj0CiMU=",
         "cache": "force-cache"
       }
     ],
@@ -1274,8 +1274,8 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "AutoszereloFeketeAkosFrontend.pdb",
-        "name": "AutoszereloFeketeAkosFrontend.tao6hi1pg9.pdb",
-        "hash": "sha256-hUmf7eQASzMYwixxSktRJBZWxkcw5nyBYI/AZx6t4UE=",
+        "name": "AutoszereloFeketeAkosFrontend.dkwmbvbihh.pdb",
+        "hash": "sha256-o7oAKT3dkH/vcN+6tWOtKcjb7Kv75yeMJbIWD2VMLdY=",
         "cache": "force-cache"
       }
     ],

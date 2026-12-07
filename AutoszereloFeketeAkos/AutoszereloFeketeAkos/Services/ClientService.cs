@@ -32,6 +32,11 @@ namespace AutoszereloFeketeAkosApi.Services
 
         public async Task DeleteClientAsync(Guid clientNum)
         {
+            if (clientNum == Guid.Empty)
+            {
+                throw new ArgumentException("Client number cannot be empty.", nameof(clientNum));
+            }
+
             var clientToDel = await _clientRepository.GetClientAsync(clientNum);
             _clientRepository.RemoveClient(clientToDel);
             await _clientRepository.SaveChangesAsync();
@@ -39,6 +44,11 @@ namespace AutoszereloFeketeAkosApi.Services
 
         public async Task<Client> GetClientAsync(Guid clientNum)
         {
+            if (clientNum == Guid.Empty)
+            {
+                throw new ArgumentException("Client number cannot be empty.", nameof(clientNum));
+            }
+
             return await _clientRepository.GetClientAsync(clientNum);
         }
 
@@ -49,6 +59,16 @@ namespace AutoszereloFeketeAkosApi.Services
 
         public async Task UpdateClientAsync(Guid clientNum, Client client)
         {
+            if (clientNum == Guid.Empty)
+            {
+                throw new ArgumentException("Client number cannot be empty.", nameof(clientNum));
+            }
+
+            if (client is null)
+            {
+                throw new ArgumentNullException(nameof(client), "New client was empty.");
+            }
+
             var clientToUpdate = await GetClientAsync(clientNum);
             clientToUpdate.Name = client.Name;
             clientToUpdate.Address = client.Address;

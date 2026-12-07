@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AutoSzereloFeketeAkos.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f6e8cbb4335c2a8565c45609146142f88a6d5a1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c079b3c3248e18ee672407e824737aac7a56ba4")]
 [assembly: System.Reflection.AssemblyProductAttribute("AutoSzereloFeketeAkos.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AutoSzereloFeketeAkos.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
