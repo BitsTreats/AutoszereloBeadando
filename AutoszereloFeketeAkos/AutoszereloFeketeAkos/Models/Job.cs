@@ -24,21 +24,5 @@ namespace AutoszereloFeketeAkosApi.Models
         public JobHelper.JOBSTATE JobState { get; set; }
 
         public string JobLog { get; set; }
-
-        public bool ChangeJobState(JobHelper.JOBSTATE newState)
-        {
-            if (newState < JobState)
-            {
-                return false;
-            }
-
-            if (newState == JobHelper.JOBSTATE.DONE && JobLog.Length == 0)
-            {
-                return false;
-            }
-
-            JobState = newState;
-            return true;
-        }
     }
 }

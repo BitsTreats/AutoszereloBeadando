@@ -45,7 +45,14 @@ else
                         <td>@job.Id</td>
                         <td>@job.JobCategory</td>
                         <td>@job.JobState</td>
-                        <td>@JobHelper.JobHourEstimation(job.VehicleManufacturingYear, job.JobCategory, job.DamageSeverity, _jobs.Count)</td>
+                        @if (job.JobState != JobHelper.JOBSTATE.DONE)
+                        {
+                            <td>@JobHelper.JobHourEstimation(job.VehicleManufacturingYear, job.JobCategory, job.DamageSeverity, _jobs)</td>
+                        }
+                        else
+                        {
+                            <td>0</td>
+                        }
                         <td>
                             <button class="btn btn-warning" @onclick="@(() => { LocalStorage.SetItem("jobToEdit", job.Id); Navigation.NavigateTo("/editJob"); })">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-wrench" viewBox="0 0 16 16">

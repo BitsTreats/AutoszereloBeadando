@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "AutoszereloFeketeAkosFrontend",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-AepvxyNmktSM8/NwoPIV39acL6+0Kb7JBvJQ7M5BXoM=",
+    "hash": "sha256-gZNBTdVe8PMhY3WRgDDl0/tVdG4Z14ik+QdQDQhRChE=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.bjoj0wmylw.js"
@@ -1248,8 +1248,8 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "AutoszereloFeketeAkosApi.Contracts.wasm",
-        "name": "AutoszereloFeketeAkosApi.Contracts.8g90j7v9hz.wasm",
-        "hash": "sha256-KDHure1rmn6HGoehMJKYCtLRgwgIMwMQzBXR8uRB7cE=",
+        "name": "AutoszereloFeketeAkosApi.Contracts.tofmnkng4u.wasm",
+        "hash": "sha256-E1AzfG6TvpzK7+IQqW0abJuxo81dQDcK4Bnpp8D2aCc=",
         "cache": "force-cache"
       },
       {
@@ -1260,22 +1260,22 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "AutoszereloFeketeAkosFrontend.wasm",
-        "name": "AutoszereloFeketeAkosFrontend.50rl3n0r1k.wasm",
-        "hash": "sha256-CyWt5tyAeBGA3MmDlrV5NSvEFpyUB149K1uGnOIWuOY=",
+        "name": "AutoszereloFeketeAkosFrontend.zxr6qa60s4.wasm",
+        "hash": "sha256-9/R/JU5PPH45csa6f86+JjDJizpyGNgw0Wq33OCNirQ=",
         "cache": "force-cache"
       }
     ],
     "pdb": [
       {
         "virtualPath": "AutoszereloFeketeAkosApi.Contracts.pdb",
-        "name": "AutoszereloFeketeAkosApi.Contracts.t58opjhlbd.pdb",
-        "hash": "sha256-r4tpcETKxC/IuQ/hLObcDZRk9gZJYu0M2ifh/dqmOK4=",
+        "name": "AutoszereloFeketeAkosApi.Contracts.tp7h614lej.pdb",
+        "hash": "sha256-USuSeFjGnLZWbNIBCRH6uqpB9OdWJmEl5g0EhavFrvg=",
         "cache": "force-cache"
       },
       {
         "virtualPath": "AutoszereloFeketeAkosFrontend.pdb",
-        "name": "AutoszereloFeketeAkosFrontend.095lgm7nf6.pdb",
-        "hash": "sha256-LJrErRdaotukYgjL3TTtHZzyflsUhUj770OJvWAIEpA=",
+        "name": "AutoszereloFeketeAkosFrontend.tao6hi1pg9.pdb",
+        "hash": "sha256-hUmf7eQASzMYwixxSktRJBZWxkcw5nyBYI/AZx6t4UE=",
         "cache": "force-cache"
       }
     ],

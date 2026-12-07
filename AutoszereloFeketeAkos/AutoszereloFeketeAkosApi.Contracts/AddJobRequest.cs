@@ -28,7 +28,6 @@ namespace AutoszereloFeketeAkosApi.Contracts
         [Required]
         public JobHelper.JOBSTATE JobState { get; init; }
 
-        [Required]
         public string JobLog { get; init; }
     }
 }

@@ -45,6 +45,15 @@ else if (_currentJob is not null)
             </select>
         </div>
         <div class="mb-3">
+            <label>Job category:</label>
+            <select class="dropdown form-control" @bind="_job.JobState">
+                <option class="dropdown-item" value="" disabled selected> -- Choose a state --</option>
+                <option class="dropdown-item" value="@JobHelper.JOBSTATE.PREPARING">@JobHelper.JOBSTATE.PREPARING.ToString()</option>
+                <option class="dropdown-item" value="@JobHelper.JOBSTATE.INPROGRESS">@JobHelper.JOBSTATE.INPROGRESS.ToString()</option>
+                <option class="dropdown-item" value="@JobHelper.JOBSTATE.DONE">@JobHelper.JOBSTATE.DONE.ToString()</option>
+            </select>
+        </div>
+        <div class="mb-3">
             <label for="short-damage-desc">Short damage description:</label>
             <InputText placeholder="@_currentJob.ShortDamageDesc" class="form-control" id="short-damage-desc" @bind-Value="_job.ShortDamageDesc" />
         </div>
@@ -131,7 +140,7 @@ else if (_currentJob is not null)
                     DamageSeverity = _job.DamageSeverity,
                     JobCategory = _job.JobCategory,
                     JobLog = _job.JobLog,
-                    JobState = _job.JobState,
+                    JobState = JobHelper.ChangeJobState(_currentJob.JobState, _job.JobState, _job.JobLog),
                     ShortDamageDesc = _job.ShortDamageDesc,
                     VehicleLicensePlate = _job.VehicleLicensePlate,
                     VehicleManufacturingYear = _job.VehicleManufacturingYear
@@ -142,9 +151,9 @@ else if (_currentJob is not null)
 
             Navigation.NavigateTo("/jobs");
         }
-        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException)
+        catch (Exception exception) when (exception is HttpRequestException or JsonException or InvalidDataException or InvalidOperationException)
         {
-            _error = $"Could not add job: {exception.Message}";
+            _error = $"Could not update job: {exception.Message}";
         }
         finally
         {

@@ -1,4 +1,5 @@
-﻿using AutoszereloFeketeAkosApi.Models;
+﻿using AutoszereloFeketeAkosApi.Contracts;
+using AutoszereloFeketeAkosApi.Models;
 using AutoszereloFeketeAkosApi.Repositories;
 
 namespace AutoszereloFeketeAkosApi.Services

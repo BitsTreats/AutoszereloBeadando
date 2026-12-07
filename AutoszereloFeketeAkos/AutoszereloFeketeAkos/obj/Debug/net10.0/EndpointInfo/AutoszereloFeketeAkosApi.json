@@ -361,20 +361,25 @@
   "components": {
     "schemas": {
       "AddClientRequest": {
+        "required": [
+          "address",
+          "email",
+          "name"
+        ],
         "type": "object",
         "properties": {
           "name": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "address": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "email": {
+            "minLength": 1,
             "type": "string",
-            "format": "email",
-            "nullable": true
+            "format": "email"
           }
         },
         "additionalProperties": false
@@ -390,6 +395,15 @@
         "additionalProperties": false
       },
       "AddJobRequest": {
+        "required": [
+          "clientNum",
+          "damageSeverity",
+          "jobCategory",
+          "jobState",
+          "shortDamageDesc",
+          "vehicleLicensePlate",
+          "vehicleManufacturingYear"
+        ],
         "type": "object",
         "properties": {
           "clientNum": {
@@ -397,9 +411,9 @@
             "format": "uuid"
           },
           "vehicleLicensePlate": {
+            "minLength": 1,
             "pattern": "[A-Z]{3}-[0-9]{3}",
-            "type": "string",
-            "nullable": true
+            "type": "string"
           },
           "vehicleManufacturingYear": {
             "maximum": 2147483647,
@@ -411,8 +425,8 @@
             "$ref": "#/components/schemas/JOBCATEGORY"
           },
           "shortDamageDesc": {
-            "type": "string",
-            "nullable": true
+            "minLength": 1,
+            "type": "string"
           },
           "damageSeverity": {
             "maximum": 10,

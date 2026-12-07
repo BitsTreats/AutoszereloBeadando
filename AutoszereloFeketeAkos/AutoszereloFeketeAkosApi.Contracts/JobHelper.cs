@@ -1,5 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 using System.Text;
 using static AutoszereloFeketeAkosApi.Contracts.JobHelper;
 
@@ -17,12 +19,34 @@ namespace AutoszereloFeketeAkosApi.Contracts
 
         public enum JOBSTATE
         {
+            [Display(Name = "PREPARING")]
             PREPARING = 1,
+            [Display(Name = "INPROGRESS")]
             INPROGRESS = 2,
+            [Display(Name = "DONE")]
             DONE = 3
         }
 
-        public static float JobHourEstimation(int VehicleManufacturingYear, JobHelper.JOBCATEGORY JobCategory, int DamageSeverity, int numberOfOngoingJobs)
+        public static JOBSTATE ChangeJobState(JOBSTATE currentState, JOBSTATE newState, string jobLog)
+        {
+            if (newState < currentState)
+            {
+                throw new InvalidOperationException("The new state cannot be a previous state!");
+            }
+            else if (currentState == JOBSTATE.PREPARING && newState != JOBSTATE.INPROGRESS)
+            {
+                throw new InvalidOperationException("The new state has to be INPROGRESS!");
+            }
+            else if (newState == JOBSTATE.DONE && jobLog.Length == 0)
+            {
+                throw new InvalidOperationException("A job is not done if its job log is empty!");
+            }
+
+            currentState = newState;
+            return currentState;
+        }
+
+        public static float JobHourEstimation(int VehicleManufacturingYear, JOBCATEGORY JobCategory, int DamageSeverity, IReadOnlyList<JobDto> jobsList)
         {
             int categoryVal;
             float vehicleAgeVal;
@@ -33,16 +57,16 @@ namespace AutoszereloFeketeAkosApi.Contracts
 
             switch (JobCategory)
             {
-                case JobHelper.JOBCATEGORY.BODY:
+                case JOBCATEGORY.BODY:
                     categoryVal = 3;
                     break;
-                case JobHelper.JOBCATEGORY.ENGINE:
+                case JOBCATEGORY.ENGINE:
                     categoryVal = 8;
                     break;
-                case JobHelper.JOBCATEGORY.CHASSIS:
+                case JOBCATEGORY.CHASSIS:
                     categoryVal = 6;
                     break;
-                case JobHelper.JOBCATEGORY.BRAKES:
+                case JOBCATEGORY.BRAKES:
                     categoryVal = 4;
                     break;
                 default:
@@ -86,6 +110,16 @@ namespace AutoszereloFeketeAkosApi.Contracts
             else
             {
                 damageSeverityVal = 1;
+            }
+
+            int numberOfOngoingJobs = 0;
+
+            foreach (var job in jobsList)
+            {
+                if (job.JobState != JOBSTATE.DONE)
+                {
+                    numberOfOngoingJobs++;
+                }
             }
 
             if (numberOfOngoingJobs >= 0 && numberOfOngoingJobs < 2)
