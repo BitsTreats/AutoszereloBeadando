@@ -15,7 +15,7 @@ namespace AutoszereloFeketeAkosApi.Repositories
         public async Task<Client> GetClientAsync(Guid clientNum)
         {
             return await _appDbContext.Clients
-                .FirstOrDefaultAsync(client => client.ClientNum == clientNum);
+                    .FirstOrDefaultAsync(client => client.ClientNum == clientNum);
         }
 
         public async Task<List<Client>> GetClientsAsync()

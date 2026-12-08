@@ -21,7 +21,16 @@ namespace AutoszereloFeketeAkosApi.Services
         {
             if (newClient is null)
             {
-                throw new ArgumentNullException(nameof(newClient));
+                throw new ArgumentNullException(nameof(newClient), "Client cannot be null.");
+            }
+
+            if (newClient.Name is null || newClient.Address is null || newClient.Email is null)
+            {
+                throw new ArgumentNullException(nameof(newClient), "No client attribute can be null.");
+            }
+            else if (newClient.Name == string.Empty || newClient.Address == string.Empty || newClient.Email == string.Empty)
+            {
+                throw new ArgumentException("No client attribute can be empty.", nameof(newClient));
             }
 
             _clientRepository.RegisterClient(newClient);
@@ -66,7 +75,7 @@ namespace AutoszereloFeketeAkosApi.Services
 
             if (client is null)
             {
-                throw new ArgumentNullException(nameof(client), "New client was empty.");
+                throw new ArgumentNullException(nameof(client), "Updated client was empty.");
             }
 
             var clientToUpdate = await GetClientAsync(clientNum);

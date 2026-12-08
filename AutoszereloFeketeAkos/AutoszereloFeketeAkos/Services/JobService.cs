@@ -12,7 +12,7 @@ namespace AutoszereloFeketeAkosApi.Services
         {
             if (jobRepository is null)
             {
-                throw new ArgumentNullException(nameof(jobRepository));
+                throw new ArgumentNullException(nameof(jobRepository), "Repository cannot be null.");
             }
 
             _jobRepository = jobRepository;
@@ -25,6 +25,11 @@ namespace AutoszereloFeketeAkosApi.Services
 
         public Task<Job> GetJobByIdAsync(Guid jobId)
         {
+            if (jobId == Guid.Empty)
+            {
+                throw new ArgumentException("Job Id cannot be empty.", nameof(jobId));
+            }
+
             return _jobRepository.GetJobByIdAsync(jobId);
         }
 
@@ -32,7 +37,7 @@ namespace AutoszereloFeketeAkosApi.Services
         {
             if (newJob is null)
             {
-                throw new ArgumentNullException(nameof(newJob));
+                throw new ArgumentNullException(nameof(newJob), "Job cannot be null.");
             }
 
             _jobRepository.RegisterJob(newJob);
@@ -41,6 +46,11 @@ namespace AutoszereloFeketeAkosApi.Services
 
         public async Task RemoveJobAsync(Guid jobId)
         {
+            if (jobId == Guid.Empty)
+            {
+                throw new ArgumentException("Job Id cannot be empty.", nameof(jobId));
+            }
+
             var jobToDel = await GetJobByIdAsync(jobId);
             _jobRepository.RemoveJob(jobToDel);
             await _jobRepository.SaveChangesAsync();
@@ -48,9 +58,14 @@ namespace AutoszereloFeketeAkosApi.Services
 
         public async Task UpdateJobAsync(Guid jobId, Job job)
         {
+            if (jobId == Guid.Empty)
+            {
+                throw new ArgumentException("Job Id cannot be empty.", nameof(jobId));
+            }
+
             if (job is null)
             {
-                throw new ArgumentNullException(nameof(job));
+                throw new ArgumentNullException(nameof(job), "New jobs data cannot be null.");
             }
 
             var jobToUpdate = await GetJobByIdAsync(jobId);
