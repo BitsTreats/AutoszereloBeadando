@@ -40,6 +40,15 @@ namespace AutoszereloFeketeAkosApi.Services
                 throw new ArgumentNullException(nameof(newJob), "Job cannot be null.");
             }
 
+            if (newJob.ShortDamageDesc is null || newJob.VehicleLicensePlate is null)
+            {
+                throw new ArgumentNullException(nameof(newJob), "Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.");
+            }
+            else if (newJob.ShortDamageDesc == string.Empty || newJob.VehicleLicensePlate == string.Empty)
+            {
+                throw new ArgumentException("Jobs ShortDamageDesc or VehicleLicensePlate cannot be empty.", nameof(newJob));
+            }
+
             _jobRepository.RegisterJob(newJob);
             await _jobRepository.SaveChangesAsync();
         }
@@ -52,31 +61,52 @@ namespace AutoszereloFeketeAkosApi.Services
             }
 
             var jobToDel = await GetJobByIdAsync(jobId);
+
+            if (jobToDel is null)
+            {
+                throw new NullReferenceException("No job was found.");
+            }
+
             _jobRepository.RemoveJob(jobToDel);
             await _jobRepository.SaveChangesAsync();
         }
 
-        public async Task UpdateJobAsync(Guid jobId, Job job)
+        public async Task UpdateJobAsync(Guid jobId, Job newJobData)
         {
             if (jobId == Guid.Empty)
             {
                 throw new ArgumentException("Job Id cannot be empty.", nameof(jobId));
             }
 
-            if (job is null)
+            if (newJobData is null)
             {
-                throw new ArgumentNullException(nameof(job), "New jobs data cannot be null.");
+                throw new ArgumentNullException(nameof(newJobData), "New jobs data cannot be null.");
+            }
+
+            if (newJobData.ShortDamageDesc is null || newJobData.VehicleLicensePlate is null)
+            {
+                throw new ArgumentNullException(nameof(newJobData), "Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.");
+            }
+            else if (newJobData.ShortDamageDesc == string.Empty || newJobData.VehicleLicensePlate == string.Empty || newJobData.ClientNum == Guid.Empty)
+            {
+                throw new ArgumentException("Jobs ShortDamageDesc or VehicleLicensePlate or ClientNum cannot be empty.", nameof(newJobData));
             }
 
             var jobToUpdate = await GetJobByIdAsync(jobId);
-            jobToUpdate.ClientNum = job.ClientNum;
-            jobToUpdate.VehicleLicensePlate = job.VehicleLicensePlate;
-            jobToUpdate.VehicleManufacturingYear = job.VehicleManufacturingYear;
-            jobToUpdate.JobCategory = job.JobCategory;
-            jobToUpdate.JobState = job.JobState;
-            jobToUpdate.JobLog = job.JobLog;
-            jobToUpdate.ShortDamageDesc = job.ShortDamageDesc;
-            jobToUpdate.DamageSeverity = job.DamageSeverity;
+
+            if (jobToUpdate is null)
+            {
+                throw new NullReferenceException("No update target was found.");
+            }
+
+            jobToUpdate.ClientNum = newJobData.ClientNum;
+            jobToUpdate.VehicleLicensePlate = newJobData.VehicleLicensePlate;
+            jobToUpdate.VehicleManufacturingYear = newJobData.VehicleManufacturingYear;
+            jobToUpdate.JobCategory = newJobData.JobCategory;
+            jobToUpdate.JobState = newJobData.JobState;
+            jobToUpdate.JobLog = newJobData.JobLog;
+            jobToUpdate.ShortDamageDesc = newJobData.ShortDamageDesc;
+            jobToUpdate.DamageSeverity = newJobData.DamageSeverity;
 
             await _jobRepository.SaveChangesAsync();
         }

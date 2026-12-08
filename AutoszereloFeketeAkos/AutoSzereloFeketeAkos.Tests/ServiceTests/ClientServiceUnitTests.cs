@@ -63,6 +63,7 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             Assert.Empty(_mockedClientRepository.ReceivedCalls());
         }
 
+
         [Fact]
         public async Task ClientDoesntExist_GetClientAsync_ThrowsNull()
         {
@@ -130,7 +131,7 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
         }
 
         [Fact]
-        public async Task ClientWithData_AddClientAsync_ClientGetsAdded()
+        public async Task ClientWithValidData_AddClientAsync_ClientGetsAdded()
         {
             // Arrange
             var clientToAdd = new Client
@@ -203,7 +204,7 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
         }
 
         [Fact]
-        public async Task ClientNumAndNewClienData_UpdateClientAsync_ClientGetsUpdated()
+        public async Task ValidClientNumAndNewClienData_UpdateClientAsync_ClientGetsUpdated()
         {
             // Arrange
             var clientToUpdateNum = Guid.CreateVersion7();
@@ -231,6 +232,40 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             // Assert
             await _mockedClientRepository.Received().GetClientAsync(clientToUpdateNum);
             await _mockedClientRepository.Received().SaveChangesAsync();
+        }
+
+        [Fact]
+        public async Task InValidClientNumAndNewClienData_UpdateClientAsync_ThrowsNullReferenceException()
+        {
+            // Arrange
+            var clientToUpdateNum = Guid.CreateVersion7();
+            Client client = new Client
+            {
+                ClientNum = Guid.CreateVersion7(),
+                Name = "Teszt Alany",
+                Address = "Pelda u. 32.",
+                Email = "tesztalany@example.com"
+            };
+
+            Client updatedClient = new Client
+            {
+                ClientNum = clientToUpdateNum,
+                Name = "Teszt Elek",
+                Address = "Elek u. 12.",
+                Email = "tesztelek@example.com"
+            };
+
+            _mockedClientRepository.GetClientAsync(client.ClientNum).Returns(client);
+
+            // Act
+            var caughtException = await Record.ExceptionAsync(
+                () => _clientService.UpdateClientAsync(clientToUpdateNum, updatedClient));
+
+            // Assert
+            var exception = Assert.IsType<NullReferenceException>(caughtException);
+            await _mockedClientRepository.Received().GetClientAsync(clientToUpdateNum);
+            await _mockedClientRepository.DidNotReceive().SaveChangesAsync();
+            Assert.StartsWith("No update target was found.", exception.Message);
         }
 
         [Fact]
@@ -281,7 +316,7 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
         }
 
         [Fact]
-        public async Task ClientNum_DeleteClientAsync_ClientGetsDeleted()
+        public async Task ValidClientNum_DeleteClientAsync_ClientGetsDeleted()
         {
             // Arrange
             var client = new Client
@@ -300,6 +335,32 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             // Assert
             _mockedClientRepository.Received().RemoveClient(client);
             await _mockedClientRepository.Received().SaveChangesAsync();
+        }
+
+        [Fact]
+        public async Task InValidClientNum_DeleteClientAsync_ThrowsNullReferenceException()
+        {
+            // Arrange
+            var clientToDeleteId = Guid.CreateVersion7();
+            var client = new Client
+            {
+                ClientNum = Guid.CreateVersion7(),
+                Name = "Teszt Alany",
+                Address = "teszt u. 200.",
+                Email = "teszt@example.com"
+            };
+
+            _mockedClientRepository.GetClientAsync(client.ClientNum).Returns(client);
+
+            // Act
+            var caughtException = await Record.ExceptionAsync(
+                () => _clientService.DeleteClientAsync(clientToDeleteId));
+
+            // Assert
+            var exception = Assert.IsType<NullReferenceException>(caughtException);
+            _mockedClientRepository.DidNotReceive().RemoveClient(client);
+            await _mockedClientRepository.DidNotReceive().SaveChangesAsync();
+            Assert.StartsWith("No client was found.", exception.Message);
         }
 
         [Fact]

@@ -47,6 +47,12 @@ namespace AutoszereloFeketeAkosApi.Services
             }
 
             var clientToDel = await _clientRepository.GetClientAsync(clientNum);
+
+            if (clientToDel is null)
+            {
+                throw new NullReferenceException("No client was found.");
+            }
+
             _clientRepository.RemoveClient(clientToDel);
             await _clientRepository.SaveChangesAsync();
         }
@@ -79,6 +85,12 @@ namespace AutoszereloFeketeAkosApi.Services
             }
 
             var clientToUpdate = await GetClientAsync(clientNum);
+
+            if (clientToUpdate is null)
+            {
+                throw new NullReferenceException("No update target was found.");
+            }
+
             clientToUpdate.Name = client.Name;
             clientToUpdate.Address = client.Address;
             clientToUpdate.Email = client.Email;
