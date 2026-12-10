@@ -26,60 +26,27 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             _clientService = new ClientService(_mockedClientRepository);
         }
 
-        [Fact]
-        public async Task DbHasJobs_GetJobsAsync_ReturnsJobsList()
+        [Theory]
+        [MemberData(nameof(EmptyAndNotEmptyJobList))]
+        public async Task DbWithAndWithoutJobs_GetJobsAsync_ReturnsJobsList(List<Job> jobsList)
         {
             // Arrange
-            List<Job> existingJobsList = new List<Job>();
-            existingJobsList.Add(new Job
-            {
-                Id = Guid.CreateVersion7(),
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "BNA-561",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body damage.",
-                JobLog = ""
-            });
-            existingJobsList.Add(new Job
-            {
-                Id = Guid.CreateVersion7(),
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "UIQ-278",
-                VehicleManufacturingYear = 2001,
-                DamageSeverity = 3,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.ENGINE,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.INPROGRESS,
-                ShortDamageDesc = "Engine damage.",
-                JobLog = ""
-            });
-
-            _mockedJobRepository.GetJobsAsync().Returns(existingJobsList);
-
-            // Act
-            var recievedJobsList = await _jobService.GetJobsAsync();
-
-            // Assert
-            await _mockedJobRepository.Received().GetJobsAsync();
-            Assert.NotEmpty(recievedJobsList);
-        }
-
-        [Fact]
-        public async Task DbHasNoJobs_GetJobsAsync_ReturnsEmptyJobsList()
-        {
-            // Arrange
-            List<Job> jobsList = new List<Job>();
-
             _mockedJobRepository.GetJobsAsync().Returns(jobsList);
 
             // Act
             var recievedJobsList = await _jobService.GetJobsAsync();
 
             // Assert
-            await _mockedJobRepository.Received().GetJobsAsync();
-            Assert.Empty(recievedJobsList);
+            if (jobsList.Count < 1)
+            {
+                await _mockedJobRepository.Received().GetJobsAsync();
+                Assert.Empty(recievedJobsList);
+            }
+            else
+            {
+                await _mockedJobRepository.Received().GetJobsAsync();
+                Assert.NotEmpty(recievedJobsList);
+            }
         }
 
         [Fact]
@@ -109,11 +76,11 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             Assert.True(returnedJob == job);
         }
 
-        [Fact]
-        public async Task InValidJobId_GetJobByIdAsync_ReturnsJob()
+        [Theory]
+        [MemberData(nameof(EmptyOrInValidJobId))]
+        public async Task InValidJobId_GetJobByIdAsync_ReturnsJob(Guid jobId)
         {
             // Arrange
-            var invalidJobId = Guid.CreateVersion7();
             var job = new Job
             {
                 Id = Guid.CreateVersion7(),
@@ -131,28 +98,20 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
 
             // Act
             var caughtException = await Record.ExceptionAsync(
-                () => _jobService.GetJobByIdAsync(invalidJobId));
-
-            // Assert
-            await _mockedJobRepository.Received().GetJobByIdAsync(invalidJobId);
-
-            Assert.Null(caughtException);
-        }
-
-        [Fact]
-        public async Task NoJobId_GetJobByIdAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var jobId = Guid.Empty;
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
                 () => _jobService.GetJobByIdAsync(jobId));
 
             // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("jobId", exception.ParamName);
-            Assert.StartsWith("Job Id cannot be empty.", exception.Message);
+            if(jobId != Guid.Empty)
+            {
+                await _mockedJobRepository.Received().GetJobByIdAsync(jobId);
+                Assert.Null(caughtException);
+            }
+            else
+            {
+                var exception = Assert.IsType<ArgumentException>(caughtException);
+                Assert.Equal("jobId", exception.ParamName);
+                Assert.StartsWith("Job Id cannot be empty.", exception.Message);
+            }
         }
 
         [Fact]
@@ -180,123 +139,41 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             await _mockedJobRepository.Received().SaveChangesAsync();
         }
 
-        [Fact]
-        public async Task JobWithNoLicencePlateData_RegisterNewJobAsync_ThrowsArgumentException()
+        [Theory]
+        [MemberData(nameof(InvalidJobVariations))]
+        public async Task JobWithInvalidData_RegisterNewJobAsync_ThrowsArgumentExceptionOrArgumentNullException(Job job)
         {
             // Arrange
-            var job = new Job
-            {
-                Id = Guid.CreateVersion7(),
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = string.Empty,
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body damage.",
-                JobLog = ""
-            };
 
             // Act
             var caughtException = await Record.ExceptionAsync(
                 () => _jobService.RegisterNewJobAsync(job));
 
             // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("newJob", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be empty.", exception.Message);
+            if (job.VehicleLicensePlate is null || job.ShortDamageDesc is null)
+            {
+                var exception = Assert.IsType<ArgumentNullException>(caughtException);
+                Assert.Equal("newJob", exception.ParamName);
+                Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.", exception.Message);
+            }
+            else if (job.ShortDamageDesc == string.Empty || job.VehicleLicensePlate == string.Empty || job.ClientNum == Guid.Empty)
+            {
+                var exception = Assert.IsType<ArgumentException>(caughtException);
+                Assert.Equal("newJob", exception.ParamName);
+                Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate or ClientNum cannot be empty.", exception.Message);
+            }
         }
 
-        [Fact]
-        public async Task JobWithNullLicencePlateData_RegisterNewJobAsync_ThrowsArgumentNullException()
+        [Theory]
+        [InlineData(null)]
+        public async Task Null_RegisterNewJobAsync_ThrowsArgumentNullException(Job job)
         {
             // Arrange
-            var job = new Job
-            {
-                Id = Guid.CreateVersion7(),
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = null,
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body damage.",
-                JobLog = ""
-            };
+
 
             // Act
             var caughtException = await Record.ExceptionAsync(
                 () => _jobService.RegisterNewJobAsync(job));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentNullException>(caughtException);
-            Assert.Equal("newJob", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.", exception.Message);
-        }
-
-        [Fact]
-        public async Task JobWithNoShortDamageDescData_RegisterNewJobAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var job = new Job
-            {
-                Id = Guid.CreateVersion7(),
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "UIO-765",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = string.Empty,
-                JobLog = ""
-            };
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.RegisterNewJobAsync(job));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("newJob", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be empty.", exception.Message);
-        }
-
-        [Fact]
-        public async Task JobWithNullShortDamageDescData_RegisterNewJobAsync_ThrowsArgumentNullException()
-        {
-            // Arrange
-            var job = new Job
-            {
-                Id = Guid.CreateVersion7(),
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = null,
-                JobLog = ""
-            };
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.RegisterNewJobAsync(job));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentNullException>(caughtException);
-            Assert.Equal("newJob", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.", exception.Message);
-        }
-
-        [Fact]
-        public async Task Null_RegisterNewJobAsync_ThrowsArgumentNullException()
-        {
-            // Arrange
-
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.RegisterNewJobAsync(null));
 
             // Assert
             var exception = Assert.IsType<ArgumentNullException>(caughtException);
@@ -358,11 +235,11 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             Assert.Equal(newJobData.VehicleManufacturingYear, updatedJob.VehicleManufacturingYear);
         }
 
-        [Fact]
-        public async Task InValidJobIdAndValidJobData_UpdateJobAsync_UpdatesTheJob()
+        [Theory]
+        [MemberData(nameof(EmptyOrInValidJobId))]
+        public async Task InValidOrEmptyJobIdAndValidJobData_UpdateJobAsync_ThrowsNullReferenceExceptionOrArgumentException(Guid jobId)
         {
             // Arrange
-            var jobToUpdateId = Guid.CreateVersion7();
             var jobToUpdateClientId = Guid.CreateVersion7();
             var jobToUpdate = new Job
             {
@@ -379,7 +256,7 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
 
             var newJobData = new Job
             {
-                Id = jobToUpdateId,
+                Id = jobId,
                 ClientNum = jobToUpdateClientId,
                 VehicleLicensePlate = "HFG-545",
                 VehicleManufacturingYear = 2000,
@@ -394,43 +271,22 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
 
             // Act
             var caughtException = await Record.ExceptionAsync(
-                () => _jobService.UpdateJobAsync(jobToUpdateId, newJobData));
+                () => _jobService.UpdateJobAsync(jobId, newJobData));
 
             // Assert
-            var exception = Assert.IsType<NullReferenceException>(caughtException);
-            await _mockedJobRepository.Received().GetJobByIdAsync(jobToUpdateId);
-            await _mockedJobRepository.DidNotReceive().SaveChangesAsync();
-            Assert.StartsWith("No update target was found.", exception.Message);
-        }
-
-        [Fact]
-        public async Task NoJobIdAndValidJobData_UpdateJobAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var jobToUpdateId = Guid.Empty;
-            var newJobData = new Job
+            if (jobId != Guid.Empty)
             {
-                Id = Guid.CreateVersion7(),
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body was slightly damaged.",
-                JobLog = ""
-            };
-
-            _mockedJobRepository.GetJobByIdAsync(newJobData.Id).Returns(newJobData);
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.UpdateJobAsync(jobToUpdateId, newJobData));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("jobId", exception.ParamName);
-            Assert.StartsWith("Job Id cannot be empty.", exception.Message);
+                var exception = Assert.IsType<NullReferenceException>(caughtException);
+                await _mockedJobRepository.Received().GetJobByIdAsync(jobId);
+                await _mockedJobRepository.DidNotReceive().SaveChangesAsync();
+                Assert.StartsWith("No update target was found.", exception.Message);
+            }
+            else
+            {
+                var exception = Assert.IsType<ArgumentException>(caughtException);
+                Assert.Equal("jobId", exception.ParamName);
+                Assert.StartsWith("Job Id cannot be empty.", exception.Message);
+            }
         }
 
         [Fact]
@@ -465,14 +321,16 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.", exception.Message);
         }
 
-        [Fact]
-        public async Task ValidJobIdAndNullLicencePlate_UpdateJobAsync_ThrowsArgumentException()
+        [Theory]
+        [MemberData(nameof(InvalidJobVariations))]
+        public async Task ValidJobIdAndJobDataVatiants_UpdateJobAsync_ThrowsArgumentException(Job job)
         {
             // Arrange
-            var jobToUpdateId = Guid.CreateVersion7();
+            Guid validJobId = Guid.CreateVersion7();
+
             var jobToUpdate = new Job
             {
-                Id = jobToUpdateId,
+                Id = validJobId,
                 ClientNum = Guid.CreateVersion7(),
                 VehicleLicensePlate = "GHF-554",
                 VehicleManufacturingYear = 1990,
@@ -483,201 +341,25 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
                 JobLog = ""
             };
 
-            var newJobData = new Job
-            {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = null,
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body was slightly damaged.",
-                JobLog = ""
-            };
-
-            _mockedJobRepository.GetJobByIdAsync(jobToUpdateId).Returns(jobToUpdate);
+            _mockedJobRepository.GetJobByIdAsync(validJobId).Returns(jobToUpdate);
 
             // Act
             var caughtException = await Record.ExceptionAsync(
-                () => _jobService.UpdateJobAsync(jobToUpdateId, newJobData));
+                () => _jobService.UpdateJobAsync(validJobId, job));
 
             // Assert
-            var exception = Assert.IsType<ArgumentNullException>(caughtException);
-            Assert.Equal("newJobData", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.", exception.Message);
-        }
-
-        [Fact]
-        public async Task ValidJobIdAndNoLicencePlate_UpdateJobAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var jobToUpdateId = Guid.CreateVersion7();
-            var jobToUpdate = new Job
+            if (job.ShortDamageDesc is null || job.VehicleLicensePlate is null)
             {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body was slightly damaged.",
-                JobLog = ""
-            };
-
-            var newJobData = new Job
+                var exception = Assert.IsType<ArgumentNullException>(caughtException);
+                Assert.Equal("newJobData", exception.ParamName);
+                Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.", exception.Message);
+            }
+            else if (job.ShortDamageDesc == string.Empty || job.VehicleLicensePlate == string.Empty || job.ClientNum == Guid.Empty)
             {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = string.Empty,
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body was slightly damaged.",
-                JobLog = ""
-            };
-
-            _mockedJobRepository.GetJobByIdAsync(jobToUpdateId).Returns(jobToUpdate);
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.UpdateJobAsync(jobToUpdateId, newJobData));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("newJobData", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate or ClientNum cannot be empty.", exception.Message);
-        }
-
-        [Fact]
-        public async Task ValidJobIdAndNullShortDamageDesc_UpdateJobAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var jobToUpdateId = Guid.CreateVersion7();
-            var jobToUpdate = new Job
-            {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body was slightly damaged.",
-                JobLog = ""
-            };
-
-            var newJobData = new Job
-            {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = null,
-                JobLog = ""
-            };
-
-            _mockedJobRepository.GetJobByIdAsync(jobToUpdateId).Returns(jobToUpdate);
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.UpdateJobAsync(jobToUpdateId, newJobData));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentNullException>(caughtException);
-            Assert.Equal("newJobData", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.", exception.Message);
-        }
-
-        [Fact]
-        public async Task ValidJobIdAndNoShortDamageDesc_UpdateJobAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var jobToUpdateId = Guid.CreateVersion7();
-            var jobToUpdate = new Job
-            {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body was slightly damaged.",
-                JobLog = ""
-            };
-
-            var newJobData = new Job
-            {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = string.Empty,
-                JobLog = ""
-            };
-
-            _mockedJobRepository.GetJobByIdAsync(jobToUpdateId).Returns(jobToUpdate);
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.UpdateJobAsync(jobToUpdateId, newJobData));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("newJobData", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate or ClientNum cannot be empty.", exception.Message);
-        }
-
-        [Fact]
-        public async Task ValidJobIdAndNoClientNum_UpdateJobAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var jobToUpdateId = Guid.CreateVersion7();
-            var jobToUpdate = new Job
-            {
-                Id = jobToUpdateId,
-                ClientNum = Guid.CreateVersion7(),
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = "Body was slightly damaged.",
-                JobLog = ""
-            };
-
-            var newJobData = new Job
-            {
-                Id = jobToUpdateId,
-                ClientNum = Guid.Empty,
-                VehicleLicensePlate = "GHF-554",
-                VehicleManufacturingYear = 1990,
-                DamageSeverity = 5,
-                JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
-                JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
-                ShortDamageDesc = string.Empty,
-                JobLog = ""
-            };
-
-            _mockedJobRepository.GetJobByIdAsync(jobToUpdateId).Returns(jobToUpdate);
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.UpdateJobAsync(jobToUpdateId, newJobData));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("newJobData", exception.ParamName);
-            Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate or ClientNum cannot be empty.", exception.Message);
+                var exception = Assert.IsType<ArgumentException>(caughtException);
+                Assert.Equal("newJobData", exception.ParamName);
+                Assert.StartsWith("Jobs ShortDamageDesc or VehicleLicensePlate or ClientNum cannot be empty.", exception.Message);
+            }
         }
 
         [Fact]
@@ -708,11 +390,11 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             await _mockedJobRepository.Received().SaveChangesAsync();
         }
 
-        [Fact]
-        public async Task InValidJobId_RemoveJobAsync_ThrowsNullReferenceException()
+        [Theory]
+        [MemberData(nameof(EmptyOrInValidJobId))]
+        public async Task EmptyOrInValidJobId_RemoveJobAsync_ThrowsNullReferenceExceptionOrArgumentException(Guid jobId)
         {
             // Arrange
-            var jobToDeleteId = Guid.CreateVersion7();
             var jobToDelete = new Job
             {
                 Id = Guid.CreateVersion7(),
@@ -730,30 +412,131 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
 
             // Act
             var caughtException = await Record.ExceptionAsync(
-                () => _jobService.RemoveJobAsync(jobToDeleteId));
+                () => _jobService.RemoveJobAsync(jobId));
 
             // Assert
-            var exception = Assert.IsType<NullReferenceException>(caughtException);
-            await _mockedJobRepository.Received().GetJobByIdAsync(jobToDeleteId);
-            _mockedJobRepository.DidNotReceive().RemoveJob(jobToDelete);
-            await _mockedJobRepository.DidNotReceive().SaveChangesAsync();
-            Assert.StartsWith("No job was found.", exception.Message);
+            if (jobId != Guid.Empty)
+            {
+                var exception = Assert.IsType<NullReferenceException>(caughtException);
+                await _mockedJobRepository.Received().GetJobByIdAsync(jobId);
+                _mockedJobRepository.DidNotReceive().RemoveJob(jobToDelete);
+                await _mockedJobRepository.DidNotReceive().SaveChangesAsync();
+                Assert.StartsWith("No job was found.", exception.Message);
+            }
+            else
+            {
+                var exception = Assert.IsType<ArgumentException>(caughtException);
+                Assert.Equal("jobId", exception.ParamName);
+                Assert.StartsWith("Job Id cannot be empty.", exception.Message);
+            }
         }
 
-        [Fact]
-        public async Task NoJobId_RemoveJobAsync_DeletesJob()
+        public static IEnumerable<object[]> EmptyOrInValidJobId =>
+        new List<object[]>
         {
-            // Arrange
-            var jobToDeleteId = Guid.Empty;
+                    new object[] { Guid.Empty},
+                    new object[] { Guid.CreateVersion7() }
+        };
 
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _jobService.RemoveJobAsync(jobToDeleteId));
+        public static IEnumerable<object[]> EmptyAndNotEmptyJobList =>
+            new List<object[]>
+            {
+                new object[] {new List<Job>()},
+                new object[] { new List<Job>() {
+                    new Job
+                    {
+                        Id = Guid.CreateVersion7(),
+                        ClientNum = Guid.CreateVersion7(),
+                        VehicleLicensePlate = "UIQ-278",
+                        VehicleManufacturingYear = 2001,
+                        DamageSeverity = 3,
+                        JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.ENGINE,
+                        JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.INPROGRESS,
+                        ShortDamageDesc = "Engine damage.",
+                        JobLog = ""
+                    },
+                    new Job
+                    {
+                        Id = Guid.CreateVersion7(),
+                        ClientNum = Guid.CreateVersion7(),
+                        VehicleLicensePlate = "BNA-561",
+                        VehicleManufacturingYear = 1990,
+                        DamageSeverity = 5,
+                        JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
+                        JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
+                        ShortDamageDesc = "Body damage.",
+                        JobLog = ""
+                    }
+                } }
+            };
 
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("jobId", exception.ParamName);
-            Assert.StartsWith("Job Id cannot be empty.", exception.Message);
-        }
+        public static IEnumerable<object[]> InvalidJobVariations =>
+            new List<object[]>
+            {
+                new object[] { new Job
+                {
+                    Id = Guid.CreateVersion7(),
+                    ClientNum = Guid.CreateVersion7(),
+                    VehicleLicensePlate = string.Empty,
+                    VehicleManufacturingYear = 1990,
+                    DamageSeverity = 5,
+                    JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
+                    JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
+                    ShortDamageDesc = "Body damage.",
+                    JobLog = ""
+                } },
+
+                new object[]{ new Job
+                {
+                    Id = Guid.CreateVersion7(),
+                    ClientNum = Guid.CreateVersion7(),
+                    VehicleLicensePlate = null,
+                    VehicleManufacturingYear = 1990,
+                    DamageSeverity = 5,
+                    JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
+                    JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
+                    ShortDamageDesc = "Body damage.",
+                    JobLog = ""
+                } },
+
+                new object[] { new Job
+                {
+                    Id = Guid.CreateVersion7(),
+                    ClientNum = Guid.CreateVersion7(),
+                    VehicleLicensePlate = "JKL-876",
+                    VehicleManufacturingYear = 1990,
+                    DamageSeverity = 5,
+                    JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
+                    JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
+                    ShortDamageDesc = string.Empty,
+                    JobLog = ""
+                } },
+
+                new object[]{ new Job
+                {
+                    Id = Guid.CreateVersion7(),
+                    ClientNum = Guid.CreateVersion7(),
+                    VehicleLicensePlate = "JKL-876",
+                    VehicleManufacturingYear = 1990,
+                    DamageSeverity = 5,
+                    JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
+                    JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
+                    ShortDamageDesc = null,
+                    JobLog = ""
+                } },
+
+                new object[]{ new Job
+                {
+                    Id = Guid.CreateVersion7(),
+                    ClientNum = Guid.Empty,
+                    VehicleLicensePlate = "JKL-876",
+                    VehicleManufacturingYear = 1990,
+                    DamageSeverity = 5,
+                    JobCategory = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBCATEGORY.BODY,
+                    JobState = AutoszereloFeketeAkosApi.Contracts.JobHelper.JOBSTATE.PREPARING,
+                    ShortDamageDesc = "Slight damage",
+                    JobLog = ""
+                } },
+            };
     }
 }

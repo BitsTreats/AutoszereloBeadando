@@ -11,7 +11,7 @@ namespace AutoszereloFeketeAkosApi.Models
         public Guid ClientNum { get; set; }
         [RegularExpression(@"[A-Z]{3}-[0-9]{3}")]
         public string VehicleLicensePlate { get; set; }
-        [Range(1900, int.MaxValue)]
+        [Range(1900, 2026)]
         public int VehicleManufacturingYear { get; set; }
 
         public JobHelper.JOBCATEGORY JobCategory { get; set; }

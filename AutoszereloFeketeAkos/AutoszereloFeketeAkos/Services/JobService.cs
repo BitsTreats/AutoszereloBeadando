@@ -44,9 +44,9 @@ namespace AutoszereloFeketeAkosApi.Services
             {
                 throw new ArgumentNullException(nameof(newJob), "Jobs ShortDamageDesc or VehicleLicensePlate cannot be null.");
             }
-            else if (newJob.ShortDamageDesc == string.Empty || newJob.VehicleLicensePlate == string.Empty)
+            else if (newJob.ShortDamageDesc == string.Empty || newJob.VehicleLicensePlate == string.Empty || newJob.ClientNum == Guid.Empty)
             {
-                throw new ArgumentException("Jobs ShortDamageDesc or VehicleLicensePlate cannot be empty.", nameof(newJob));
+                throw new ArgumentException("Jobs ShortDamageDesc or VehicleLicensePlate or ClientNum cannot be empty.", nameof(newJob));
             }
 
             _jobRepository.RegisterJob(newJob);

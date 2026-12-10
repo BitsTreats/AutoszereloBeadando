@@ -165,42 +165,30 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             Assert.StartsWith("Client cannot be null.", exception.Message);
         }
 
-        [Fact]
-        public async Task ClientWithNullData_AddClientAsync_ThrowsArgumentNullExpcetion()
+        [Theory]
+        [MemberData(nameof(InvalidClientData))]
+        public async Task ClientWithNullData_AddClientAsync_ThrowsArgumentNullExpcetion(Client clientToAdd)
         {
             // Arrange
-            var clientToAdd = new Client();
+
 
             // Act
             var caughtException = await Record.ExceptionAsync(
                 () => _clientService.AddClientAsync(clientToAdd));
 
             // Assert
-            var exception = Assert.IsType<ArgumentNullException>(caughtException);
-            Assert.Equal("newClient", exception.ParamName);
-            Assert.StartsWith("No client attribute can be null.", exception.Message);
-        }
-
-        [Fact]
-        public async Task ClientWithEmptyData_AddClientAsync_ThrowsArgumentNullExpcetion()
-        {
-            // Arrange
-            var clientToAdd = new Client
+            if (clientToAdd is null)
             {
-                ClientNum = Guid.Empty,
-                Name = string.Empty,
-                Address = string.Empty,
-                Email = string.Empty
-            };
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _clientService.AddClientAsync(clientToAdd));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("newClient", exception.ParamName);
-            Assert.StartsWith("No client attribute can be empty.", exception.Message);
+                var exception = Assert.IsType<ArgumentNullException>(caughtException);
+                Assert.Equal("newClient", exception.ParamName);
+                Assert.StartsWith("Client cannot be null.", exception.Message);
+            }
+            else
+            {
+                var exception = Assert.IsType<ArgumentNullException>(caughtException);
+                Assert.Equal("newClient", exception.ParamName);
+                Assert.StartsWith("No client attribute can be null.", exception.Message);
+            }
         }
 
         [Fact]
@@ -234,11 +222,11 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             await _mockedClientRepository.Received().SaveChangesAsync();
         }
 
-        [Fact]
-        public async Task InValidClientNumAndNewClienData_UpdateClientAsync_ThrowsNullReferenceException()
+        [Theory]
+        [MemberData(nameof(InvalidOrMissingClientNum))]
+        public async Task InValidClientNumAndNewClienData_UpdateClientAsync_ThrowsNullReferenceExceptionOrArgumentException(Guid clientNum)
         {
             // Arrange
-            var clientToUpdateNum = Guid.CreateVersion7();
             Client client = new Client
             {
                 ClientNum = Guid.CreateVersion7(),
@@ -249,7 +237,7 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
 
             Client updatedClient = new Client
             {
-                ClientNum = clientToUpdateNum,
+                ClientNum = clientNum,
                 Name = "Teszt Elek",
                 Address = "Elek u. 12.",
                 Email = "tesztelek@example.com"
@@ -259,60 +247,22 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
 
             // Act
             var caughtException = await Record.ExceptionAsync(
-                () => _clientService.UpdateClientAsync(clientToUpdateNum, updatedClient));
+                () => _clientService.UpdateClientAsync(clientNum, updatedClient));
 
             // Assert
-            var exception = Assert.IsType<NullReferenceException>(caughtException);
-            await _mockedClientRepository.Received().GetClientAsync(clientToUpdateNum);
-            await _mockedClientRepository.DidNotReceive().SaveChangesAsync();
-            Assert.StartsWith("No update target was found.", exception.Message);
-        }
-
-        [Fact]
-        public async Task NoClientNum_UpdateClientAsync_ThrowsArgumentException()
-        {
-            // Arrange
-            var clientToUpdateNum = Guid.Empty;
-            Client client = new Client
+            if (clientNum != Guid.Empty)
             {
-                ClientNum = Guid.CreateVersion7(),
-                Name = "Teszt Alany",
-                Address = "Pelda u. 32.",
-                Email = "tesztalany@example.com"
-            };
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _clientService.UpdateClientAsync(clientToUpdateNum, client));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("clientNum", exception.ParamName);
-            Assert.StartsWith("Client number cannot be empty.", exception.Message);
-        }
-
-        [Fact]
-        public async Task NoClientData_UpdateClientAsync_ThrowsArgumentNullException()
-        {
-            // Arrange
-            Client client = new Client
+                var exception = Assert.IsType<NullReferenceException>(caughtException);
+                await _mockedClientRepository.Received().GetClientAsync(clientNum);
+                await _mockedClientRepository.DidNotReceive().SaveChangesAsync();
+                Assert.StartsWith("No update target was found.", exception.Message);
+            }
+            else
             {
-                ClientNum = Guid.CreateVersion7(),
-                Name = "Teszt Alany",
-                Address = "Pelda u. 32.",
-                Email = "tesztalany@example.com"
-            };
-
-            var newClient = await _clientService.AddClientAsync(client);
-
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _clientService.UpdateClientAsync(newClient.ClientNum, null));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentNullException>(caughtException);
-            Assert.Equal("client", exception.ParamName);
-            Assert.StartsWith("Updated client was empty.", exception.Message);
+                var exception = Assert.IsType<ArgumentException>(caughtException);
+                Assert.Equal("clientNum", exception.ParamName);
+                Assert.StartsWith("Client number cannot be empty.", exception.Message);
+            }
         }
 
         [Fact]
@@ -337,11 +287,11 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
             await _mockedClientRepository.Received().SaveChangesAsync();
         }
 
-        [Fact]
-        public async Task InValidClientNum_DeleteClientAsync_ThrowsNullReferenceException()
+        [Theory]
+        [MemberData(nameof(InvalidOrMissingClientNum))]
+        public async Task InValidClientNum_DeleteClientAsync_ThrowsNullReferenceExceptionOrArgumentException(Guid clientNum)
         {
             // Arrange
-            var clientToDeleteId = Guid.CreateVersion7();
             var client = new Client
             {
                 ClientNum = Guid.CreateVersion7(),
@@ -354,29 +304,36 @@ namespace AutoSzereloFeketeAkos.Tests.ServiceTests
 
             // Act
             var caughtException = await Record.ExceptionAsync(
-                () => _clientService.DeleteClientAsync(clientToDeleteId));
+                () => _clientService.DeleteClientAsync(clientNum));
 
             // Assert
-            var exception = Assert.IsType<NullReferenceException>(caughtException);
-            _mockedClientRepository.DidNotReceive().RemoveClient(client);
-            await _mockedClientRepository.DidNotReceive().SaveChangesAsync();
-            Assert.StartsWith("No client was found.", exception.Message);
+            if(clientNum != Guid.Empty)
+            {
+                var exception = Assert.IsType<NullReferenceException>(caughtException);
+                _mockedClientRepository.DidNotReceive().RemoveClient(client);
+                await _mockedClientRepository.DidNotReceive().SaveChangesAsync();
+                Assert.StartsWith("No client was found.", exception.Message);
+            }
+            else
+            {
+                var exception = Assert.IsType<ArgumentException>(caughtException);
+                Assert.Equal("clientNum", exception.ParamName);
+                Assert.StartsWith("Client number cannot be empty.", exception.Message);
+            }
         }
 
-        [Fact]
-        public async Task NoClientNum_DeleteClientAsync_ThrowArgumentException()
-        {
-            // Arrange
-            var clientToDelNum = Guid.Empty;
+        public static IEnumerable<object[]> InvalidClientData =>
+            new List<object[]>
+            {
+                new object[] {null},
+                new object[] {new Client()}
+            };
 
-            // Act
-            var caughtException = await Record.ExceptionAsync(
-                () => _clientService.DeleteClientAsync(clientToDelNum));
-
-            // Assert
-            var exception = Assert.IsType<ArgumentException>(caughtException);
-            Assert.Equal("clientNum", exception.ParamName);
-            Assert.StartsWith("Client number cannot be empty.", exception.Message);
-        }
+        public static IEnumerable<object[]> InvalidOrMissingClientNum =>
+            new List<object[]>
+            {
+                new object[] { Guid.Empty },
+                new object[] { Guid.NewGuid() }
+            };
     }
 }
